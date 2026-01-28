@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_18_R,2019,18,mexico_city,Mexico City,Mexico,2019-10-27,71,0 days 00:00:46.119000,0.5,4.260690032947619,0.8515562649640862

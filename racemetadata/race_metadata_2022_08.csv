@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_08_R,2022,8,baku,Baku,Azerbaijan,2022-06-12,51,0 days 00:00:52.791000,0.0,5.932429739911797,0.8403141361256544

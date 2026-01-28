@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_18_R,2023,18,austin,Austin,United States,2023-10-22,56,0 days 00:00:45.699500,0.0,5.443981509535401,0.7612612612612613

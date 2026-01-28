@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_15_R,2024,15,zandvoort,Zandvoort,Netherlands,2024-08-25,72,0 days 00:00:45.203500,0.6666666666666666,4.229378155861018,0.8718518518518519

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_16_R,2021,16,istanbul,Istanbul,Turkey,2021-10-10,58,0 days 00:00:43.550500,0.0,5.263898969310185,0.9136029411764706

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_14_R,2021,14,monza,Monza,Italy,2021-09-12,53,0 days 00:01:03.060000,0.3333333333333333,5.74297156741046,0.8994490358126722

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_06_R,2022,6,barcelona,Barcelona,Spain,2022-05-22,66,0 days 00:00:45.285000,0.0,4.6202093691481965,0.7954128440366972

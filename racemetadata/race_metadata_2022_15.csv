@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_15_R,2022,15,zandvoort,Zandvoort,Netherlands,2022-09-04,72,0 days 00:01:01.941000,0.6666666666666666,4.2350040669043265,0.8418727915194346

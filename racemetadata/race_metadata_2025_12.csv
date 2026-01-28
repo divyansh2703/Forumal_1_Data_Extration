@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_12_R,2025,12,silverstone,Silverstone,United Kingdom,2025-07-06,52,0 days 00:00:52.435000,0.5,5.8190870989638706,0.8159509202453987

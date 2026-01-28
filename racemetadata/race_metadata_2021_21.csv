@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_21_R,2021,21,jeddah,Jeddah,Saudi Arabia,2021-12-05,50,0 days 00:16:48.238000,1.0,6.104238586676796,0.8728652751423149

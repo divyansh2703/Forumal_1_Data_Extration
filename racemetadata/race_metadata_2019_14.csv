@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_14_R,2019,14,monza,Monza,Italy,2019-09-08,53,0 days 00:00:56.909000,0.3333333333333333,5.778438888395943,0.8132875143184422

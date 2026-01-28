@@ -1,0 +1,18 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2023_21_R,2023,50,50,red_flag,chequered flag
+2023_21_R,2023,3,3,safety_car,
+2023_21_R,2023,3,4,safety_car,
+2023_21_R,2023,3,28,safety_car,safety car deployed
+2023_21_R,2023,4,4,safety_car,
+2023_21_R,2023,4,5,safety_car,
+2023_21_R,2023,5,5,safety_car,
+2023_21_R,2023,5,6,safety_car,
+2023_21_R,2023,6,6,safety_car,
+2023_21_R,2023,26,26,safety_car,
+2023_21_R,2023,26,27,safety_car,
+2023_21_R,2023,27,27,safety_car,
+2023_21_R,2023,27,28,safety_car,
+2023_21_R,2023,28,28,safety_car,
+2023_21_R,2023,1,1,virtual_safety_car,
+2023_21_R,2023,1,2,virtual_safety_car,virtual safety car deployed
+2023_21_R,2023,2,2,virtual_safety_car,

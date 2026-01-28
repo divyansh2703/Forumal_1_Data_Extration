@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_13_R,2021,13,zandvoort,Zandvoort,Netherlands,2021-09-05,72,0 days 00:00:41.376000,0.5,4.233453280711373,0.8985167837626854

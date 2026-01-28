@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_03_R,2024,3,melbourne,Melbourne,Australia,2024-03-24,57,0 days 00:00:39.078000,0.6666666666666666,5.222951796127133,0.8154205607476636

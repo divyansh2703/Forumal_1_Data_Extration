@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_13_R,2019,13,spafrancorchamps,Spa-Francorchamps,Belgium,2019-09-01,44,0 days 00:00:41.369000,1.0,6.968697951095746,0.7343283582089553

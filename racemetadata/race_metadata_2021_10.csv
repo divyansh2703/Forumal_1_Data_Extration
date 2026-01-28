@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_10_R,2021,10,silverstone,Silverstone,Great Britain,2021-07-18,52,0 days 00:01:05.431000,1.0,5.820168901124029,0.8574793875147232

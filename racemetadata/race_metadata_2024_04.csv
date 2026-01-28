@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_04_R,2024,4,suzuka,Suzuka,Japan,2024-04-07,53,0 days 00:00:48.265500,0.0,5.766675066642605,0.7927927927927928

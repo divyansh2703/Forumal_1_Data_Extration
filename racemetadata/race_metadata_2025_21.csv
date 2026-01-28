@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_21_R,2025,21,so_paulo,São Paulo,Brazil,2025-11-09,71,0 days 00:00:46.607000,1.0,4.231663156862373,0.732824427480916

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_16_R,2019,16,sochi,Sochi,Russia,2019-09-29,53,0 days 00:01:06.836000,1.0,5.816921385749756,0.8673883626522327

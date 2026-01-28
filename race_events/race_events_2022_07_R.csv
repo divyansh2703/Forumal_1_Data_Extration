@@ -1,0 +1,19 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2022_07_R,2022,1,64,red_flag,red flag
+2022_07_R,2022,1,1,safety_car,
+2022_07_R,2022,1,32,safety_car,formation lap will be started behind the safety car
+2022_07_R,2022,2,2,safety_car,
+2022_07_R,2022,25,25,safety_car,
+2022_07_R,2022,26,26,safety_car,
+2022_07_R,2022,27,27,safety_car,
+2022_07_R,2022,27,28,safety_car,
+2022_07_R,2022,28,28,safety_car,
+2022_07_R,2022,28,29,safety_car,
+2022_07_R,2022,29,29,safety_car,
+2022_07_R,2022,29,30,safety_car,
+2022_07_R,2022,30,30,safety_car,
+2022_07_R,2022,25,25,virtual_safety_car,
+2022_07_R,2022,25,26,virtual_safety_car,
+2022_07_R,2022,26,26,virtual_safety_car,
+2022_07_R,2022,26,27,virtual_safety_car,
+2022_07_R,2022,27,27,virtual_safety_car,virtual safety car deployed

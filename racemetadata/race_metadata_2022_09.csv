@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_09_R,2022,9,montral,Montréal,Canada,2022-06-19,70,0 days 00:01:06.425000,1.0,4.30080898307251,0.860078277886497

@@ -1,0 +1,24 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2020_15_R,2020,1,57,red_flag,red flag
+2020_15_R,2020,1,1,safety_car,safety car through the pit lane
+2020_15_R,2020,2,2,safety_car,safety car will enter pits: standing start
+2020_15_R,2020,3,3,safety_car,
+2020_15_R,2020,3,4,safety_car,
+2020_15_R,2020,3,55,safety_car,safety car deployed
+2020_15_R,2020,4,4,safety_car,
+2020_15_R,2020,4,5,safety_car,
+2020_15_R,2020,5,5,safety_car,
+2020_15_R,2020,5,6,safety_car,
+2020_15_R,2020,6,6,safety_car,
+2020_15_R,2020,6,7,safety_car,
+2020_15_R,2020,7,7,safety_car,
+2020_15_R,2020,7,8,safety_car,
+2020_15_R,2020,8,8,safety_car,
+2020_15_R,2020,53,53,safety_car,
+2020_15_R,2020,53,54,safety_car,
+2020_15_R,2020,54,54,safety_car,
+2020_15_R,2020,55,55,safety_car,
+2020_15_R,2020,55,56,safety_car,
+2020_15_R,2020,56,56,safety_car,
+2020_15_R,2020,56,57,safety_car,
+2020_15_R,2020,57,57,safety_car,

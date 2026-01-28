@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_11_R,2019,11,hockenheim,Hockenheim,Germany,2019-07-28,64,0 days 00:01:08.206500,1.0,4.570040532518902,0.749618320610687

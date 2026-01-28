@@ -1,0 +1,21 @@
+race_id,season,lap_number,driver_id,team_id,pit_stop_number,pit_entry_time,pit_exit_time,pit_lane_time,stationary_time,tyre_compound_before,tyre_compound_after,tyre_age_before
+2023_05_R,2023,22,albon,williams,1,0 days 01:37:21.621000,0 days 01:37:44.058000,0 days 00:00:22.437000,,MEDIUM,HARD,22
+2023_05_R,2023,24,alonso,aston_martin,1,0 days 01:40:01.181000,0 days 01:40:23.869000,0 days 00:00:22.688000,,MEDIUM,HARD,25
+2023_05_R,2023,15,bottas,alfa,1,0 days 01:26:22.878000,0 days 01:26:46.112000,0 days 00:00:23.234000,,MEDIUM,HARD,15
+2023_05_R,2023,15,de_vries,alphatauri,1,0 days 01:26:32.737000,0 days 01:26:56.331000,0 days 00:00:23.594000,,MEDIUM,HARD,15
+2023_05_R,2023,15,gasly,alpine,1,0 days 01:26:15.441000,0 days 01:26:37.894000,0 days 00:00:22.453000,,MEDIUM,HARD,15
+2023_05_R,2023,37,hamilton,mercedes,1,0 days 02:00:29.058000,0 days 02:00:51.245000,0 days 00:00:22.187000,,HARD,MEDIUM,37
+2023_05_R,2023,33,hulkenberg,haas,1,0 days 01:54:25.359000,0 days 01:54:48.578000,0 days 00:00:23.219000,,HARD,MEDIUM,33
+2023_05_R,2023,17,leclerc,ferrari,1,0 days 01:29:24.829000,0 days 01:29:46.876000,0 days 00:00:22.047000,,MEDIUM,HARD,17
+2023_05_R,2023,14,kevin_magnussen,haas,1,0 days 01:24:45.114000,0 days 01:25:07.692000,0 days 00:00:22.578000,,MEDIUM,HARD,14
+2023_05_R,2023,4,norris,mclaren,1,0 days 01:09:17.234000,0 days 01:09:41.311000,0 days 00:00:24.077000,,SOFT,HARD,4
+2023_05_R,2023,39,ocon,alpine,1,0 days 02:03:32.650000,0 days 02:03:54.587000,0 days 00:00:21.937000,,HARD,MEDIUM,39
+2023_05_R,2023,20,perez,red_bull,1,0 days 01:33:47.186000,0 days 01:34:09.092000,0 days 00:00:21.906000,,MEDIUM,HARD,20
+2023_05_R,2023,5,piastri,mclaren,1,0 days 01:10:48.248000,0 days 01:11:10.513000,0 days 00:00:22.265000,,SOFT,HARD,5
+2023_05_R,2023,17,russell,mercedes,1,0 days 01:29:17.329000,0 days 01:29:39.658000,0 days 00:00:22.329000,,MEDIUM,HARD,17
+2023_05_R,2023,18,sainz,ferrari,1,0 days 01:30:46.078000,0 days 01:31:08.359000,0 days 00:00:22.281000,,MEDIUM,HARD,18
+2023_05_R,2023,2,sargeant,williams,1,0 days 01:06:09.079000,0 days 01:06:57.985000,0 days 00:00:48.906000,,MEDIUM,HARD,2
+2023_05_R,2023,42,stroll,aston_martin,1,0 days 02:08:18.037000,0 days 02:08:40.631000,0 days 00:00:22.594000,,HARD,MEDIUM,43
+2023_05_R,2023,36,tsunoda,alphatauri,1,0 days 01:59:00.325000,0 days 01:59:22.575000,0 days 00:00:22.250000,,HARD,MEDIUM,36
+2023_05_R,2023,45,max_verstappen,red_bull,1,0 days 02:11:57.160000,0 days 02:12:19.847000,0 days 00:00:22.687000,,HARD,MEDIUM,45
+2023_05_R,2023,31,zhou,alfa,1,0 days 01:51:26.830000,0 days 01:51:49.580000,0 days 00:00:22.750000,,HARD,MEDIUM,31

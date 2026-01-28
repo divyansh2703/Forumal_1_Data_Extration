@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_14_R,2023,14,monza,Monza,Italy,2023-09-03,51,0 days 00:00:49.615000,0.3333333333333333,5.758338865929319,0.8009259259259259

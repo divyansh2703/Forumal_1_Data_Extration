@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2020_07_R,2020,7,spafrancorchamps,Spa-Francorchamps,Belgium,2020-08-30,44,0 days 00:00:30.467000,1.0,6.974906982710294,0.8496932515337423

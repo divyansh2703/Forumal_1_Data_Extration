@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_04_R,2023,4,baku,Baku,Azerbaijan,2023-04-30,51,0 days 00:00:44.148000,0.5,5.944693225358105,0.9029585798816568

@@ -1,0 +1,14 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2024_20_R,2024,71,71,red_flag,chequered flag
+2024_20_R,2024,1,1,safety_car,
+2024_20_R,2024,1,2,safety_car,
+2024_20_R,2024,1,6,safety_car,safety car deployed
+2024_20_R,2024,2,2,safety_car,
+2024_20_R,2024,2,3,safety_car,
+2024_20_R,2024,3,3,safety_car,
+2024_20_R,2024,3,4,safety_car,
+2024_20_R,2024,4,4,safety_car,
+2024_20_R,2024,4,5,safety_car,
+2024_20_R,2024,5,5,safety_car,
+2024_20_R,2024,5,6,safety_car,
+2024_20_R,2024,6,6,safety_car,

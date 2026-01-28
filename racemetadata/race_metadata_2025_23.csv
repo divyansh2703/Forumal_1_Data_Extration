@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_23_R,2025,23,lusail,Lusail,Qatar,2025-11-30,57,0 days 00:01:05.271000,1.0,5.394593857569123,0.8915929203539823

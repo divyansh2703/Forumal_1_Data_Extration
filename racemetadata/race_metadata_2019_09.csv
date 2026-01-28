@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_09_R,2019,9,spielberg,Spielberg,Austria,2019-06-30,71,0 days 00:00:43.632000,0.6666666666666666,4.303238572773166,0.8875562218890555

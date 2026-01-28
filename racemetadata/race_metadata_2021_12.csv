@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_12_R,2021,12,spafrancorchamps,Spa-Francorchamps,Belgium,2021-08-29,,,0.0,,

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2020_08_R,2020,8,monza,Monza,Italy,2020-09-06,53,0 days 00:01:58.345000,1.0,5.767740093260037,0.8663967611336032

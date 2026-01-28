@@ -1,0 +1,20 @@
+race_id,season,lap_number,driver_id,team_id,pit_stop_number,pit_entry_time,pit_exit_time,pit_lane_time,stationary_time,tyre_compound_before,tyre_compound_after,tyre_age_before
+2022_02_R,2022,13,albon,williams,1,0 days 01:23:54.631000,0 days 01:24:15.299000,0 days 00:00:20.668000,,MEDIUM,HARD,13
+2022_02_R,2022,16,alonso,alpine,1,0 days 01:28:40.704000,0 days 01:29:02.229000,0 days 00:00:21.525000,,MEDIUM,HARD,16
+2022_02_R,2022,16,bottas,alfa,1,0 days 01:28:44.084000,0 days 01:29:06.651000,0 days 00:00:22.567000,,MEDIUM,HARD,16
+2022_02_R,2022,35,bottas,alfa,2,0 days 02:02:48.991000,0 days 02:03:11.780000,0 days 00:00:22.789000,,HARD,MEDIUM,19
+2022_02_R,2022,15,gasly,alphatauri,1,0 days 01:26:53.342000,0 days 01:27:16.154000,0 days 00:00:22.812000,,MEDIUM,HARD,15
+2022_02_R,2022,40,hamilton,mercedes,1,0 days 02:11:59.558000,0 days 02:12:21.356000,0 days 00:00:21.798000,,HARD,MEDIUM,41
+2022_02_R,2022,37,hulkenberg,aston_martin,1,0 days 02:06:16.735000,0 days 02:06:38.176000,0 days 00:00:21.441000,,HARD,MEDIUM,38
+2022_02_R,2022,16,leclerc,ferrari,1,0 days 01:27:55.649000,0 days 01:28:16.673000,0 days 00:00:21.024000,,MEDIUM,HARD,16
+2022_02_R,2022,37,kevin_magnussen,haas,1,0 days 02:05:57.903000,0 days 02:06:20.285000,0 days 00:00:22.382000,,HARD,MEDIUM,39
+2022_02_R,2022,16,norris,mclaren,1,0 days 01:28:55.209000,0 days 01:29:15.592000,0 days 00:00:20.383000,,MEDIUM,HARD,16
+2022_02_R,2022,16,ocon,alpine,1,0 days 01:28:51.304000,0 days 01:29:12.433000,0 days 00:00:21.129000,,MEDIUM,HARD,16
+2022_02_R,2022,15,perez,red_bull,1,0 days 01:26:12.906000,0 days 01:26:33.384000,0 days 00:00:20.478000,,MEDIUM,HARD,15
+2022_02_R,2022,8,ricciardo,mclaren,1,0 days 01:15:37.674000,0 days 01:15:58.311000,0 days 00:00:20.637000,,MEDIUM,HARD,8
+2022_02_R,2022,16,russell,mercedes,1,0 days 01:28:21.549000,0 days 01:28:42.969000,0 days 00:00:21.420000,,MEDIUM,HARD,16
+2022_02_R,2022,16,sainz,ferrari,1,0 days 01:28:04.594000,0 days 01:28:26.142000,0 days 00:00:21.548000,,MEDIUM,HARD,16
+2022_02_R,2022,13,stroll,aston_martin,1,0 days 01:23:49.710000,0 days 01:24:12.053000,0 days 00:00:22.343000,,MEDIUM,HARD,14
+2022_02_R,2022,16,max_verstappen,red_bull,1,0 days 01:27:59.039000,0 days 01:28:19.770000,0 days 00:00:20.731000,,MEDIUM,HARD,16
+2022_02_R,2022,16,zhou,alfa,1,0 days 01:28:56.477000,0 days 01:29:30.130000,0 days 00:00:33.653000,,MEDIUM,HARD,16
+2022_02_R,2022,27,zhou,alfa,2,0 days 01:50:19.110000,0 days 01:50:34.215000,0 days 00:00:15.105000,,HARD,HARD,11

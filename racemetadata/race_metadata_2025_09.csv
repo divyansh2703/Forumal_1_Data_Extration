@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_09_R,2025,9,barcelona,Barcelona,Spain,2025-06-01,66,0 days 00:00:46.039500,1.0,4.632957307781418,0.7686034658511722

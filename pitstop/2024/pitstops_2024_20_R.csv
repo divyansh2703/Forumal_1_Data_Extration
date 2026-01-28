@@ -1,0 +1,22 @@
+race_id,season,lap_number,driver_id,team_id,pit_stop_number,pit_entry_time,pit_exit_time,pit_lane_time,stationary_time,tyre_compound_before,tyre_compound_after,tyre_age_before
+2024_20_R,2024,49,bottas,sauber,1,0 days 02:08:43.389000,0 days 02:09:05.985000,0 days 00:00:22.596000,,HARD,MEDIUM,50
+2024_20_R,2024,47,colapinto,williams,1,0 days 02:05:49.833000,0 days 02:06:13.782000,0 days 00:00:23.949000,,HARD,MEDIUM,47
+2024_20_R,2024,28,gasly,alpine,1,0 days 01:39:23.394000,0 days 01:39:46.672000,0 days 00:00:23.278000,,MEDIUM,HARD,28
+2024_20_R,2024,28,hamilton,mercedes,1,0 days 01:39:10.359000,0 days 01:39:32.851000,0 days 00:00:22.492000,,MEDIUM,HARD,28
+2024_20_R,2024,29,hulkenberg,haas,1,0 days 01:40:43.158000,0 days 01:41:06.308000,0 days 00:00:23.150000,,MEDIUM,HARD,29
+2024_20_R,2024,39,lawson,rb,1,0 days 01:54:42.627000,0 days 01:55:05.070000,0 days 00:00:22.443000,,HARD,MEDIUM,39
+2024_20_R,2024,65,lawson,rb,2,0 days 02:30:42.649000,0 days 02:31:12.849000,0 days 00:00:30.200000,,MEDIUM,SOFT,26
+2024_20_R,2024,31,leclerc,ferrari,1,0 days 01:42:57.947000,0 days 01:43:20.765000,0 days 00:00:22.818000,,MEDIUM,HARD,31
+2024_20_R,2024,69,leclerc,ferrari,2,0 days 02:34:31.852000,0 days 02:34:54.679000,0 days 00:00:22.827000,,HARD,SOFT,38
+2024_20_R,2024,30,kevin_magnussen,haas,1,0 days 01:42:03.964000,0 days 01:42:27.442000,0 days 00:00:23.478000,,MEDIUM,HARD,30
+2024_20_R,2024,30,norris,mclaren,1,0 days 01:41:42.372000,0 days 01:42:04.460000,0 days 00:00:22.088000,,MEDIUM,HARD,30
+2024_20_R,2024,48,ocon,alpine,1,0 days 02:07:26.498000,0 days 02:07:49.721000,0 days 00:00:23.223000,,HARD,MEDIUM,48
+2024_20_R,2024,20,perez,red_bull,1,0 days 01:28:22.496000,0 days 01:28:50.144000,0 days 00:00:27.648000,,HARD,MEDIUM,20
+2024_20_R,2024,43,perez,red_bull,2,0 days 02:00:41.249000,0 days 02:01:03.356000,0 days 00:00:22.107000,,MEDIUM,MEDIUM,23
+2024_20_R,2024,68,perez,red_bull,3,0 days 02:35:08.870000,0 days 02:35:30.778000,0 days 00:00:21.908000,,MEDIUM,SOFT,25
+2024_20_R,2024,39,piastri,mclaren,1,0 days 01:54:36.929000,0 days 01:54:58.718000,0 days 00:00:21.789000,,MEDIUM,HARD,39
+2024_20_R,2024,31,russell,mercedes,1,0 days 01:43:11.756000,0 days 01:43:34.362000,0 days 00:00:22.606000,,MEDIUM,HARD,31
+2024_20_R,2024,32,sainz,ferrari,1,0 days 01:44:10.852000,0 days 01:44:33.101000,0 days 00:00:22.249000,,MEDIUM,HARD,32
+2024_20_R,2024,26,stroll,aston_martin,1,0 days 01:36:44.405000,0 days 01:37:06.961000,0 days 00:00:22.556000,,MEDIUM,HARD,27
+2024_20_R,2024,26,max_verstappen,red_bull,1,0 days 01:36:10.842000,0 days 01:36:54.586000,0 days 00:00:43.744000,,MEDIUM,HARD,26
+2024_20_R,2024,43,zhou,sauber,1,0 days 02:00:37.180000,0 days 02:01:00.113000,0 days 00:00:22.933000,,HARD,MEDIUM,44

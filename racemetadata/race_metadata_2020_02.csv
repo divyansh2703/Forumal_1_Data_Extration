@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2020_02_R,2020,2,spielberg,Spielberg,Austria,2020-07-12,71,0 days 00:00:42.731500,1.0,4.308895332489416,0.8558476881233001

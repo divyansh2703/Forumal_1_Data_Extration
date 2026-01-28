@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_08_R,2024,8,monaco,Monaco,Monaco,2024-05-26,78,0 days 01:19:24.729500,0.5,3.2840457685998308,0.9822485207100592

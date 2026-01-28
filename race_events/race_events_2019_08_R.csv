@@ -1,0 +1,7 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2019_08_R,2019,53,53,red_flag,chequered flag
+2019_08_R,2019,48,48,virtual_safety_car,
+2019_08_R,2019,49,49,virtual_safety_car,
+2019_08_R,2019,49,50,virtual_safety_car,
+2019_08_R,2019,50,50,virtual_safety_car,virtual safety car deployed
+2019_08_R,2019,51,51,virtual_safety_car,

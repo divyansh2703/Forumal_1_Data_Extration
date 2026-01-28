@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_15_R,2019,15,singapore,Singapore,Singapore,2019-09-22,61,0 days 00:00:59.694000,1.0,5.0409530046007305,0.7937569676700111

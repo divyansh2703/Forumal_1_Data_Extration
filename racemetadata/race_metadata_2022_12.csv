@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_12_R,2022,12,le_castellet,Le Castellet,France,2022-07-24,53,0 days 00:01:14.874000,1.0,5.7641142207688185,0.8833535844471446

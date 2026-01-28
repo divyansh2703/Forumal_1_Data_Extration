@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_20_R,2019,20,so_paulo,São Paulo,Brazil,2019-11-17,71,0 days 00:00:45.661000,1.0,4.251761752149885,0.7628205128205128

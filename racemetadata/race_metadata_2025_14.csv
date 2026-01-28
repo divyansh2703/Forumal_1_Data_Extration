@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_14_R,2025,14,budapest,Budapest,Hungary,2025-08-03,70,0 days 00:00:42.442000,0.0,4.3548281230692325,0.8329411764705883

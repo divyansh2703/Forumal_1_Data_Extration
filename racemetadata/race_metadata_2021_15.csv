@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_15_R,2021,15,sochi,Sochi,Russia,2021-09-26,53,0 days 00:01:03.556000,0.0,5.789640063430371,0.7396963123644251

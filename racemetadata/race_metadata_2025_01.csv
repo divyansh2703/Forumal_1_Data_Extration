@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_01_R,2025,1,melbourne,Melbourne,Australia,2025-03-16,57,0 days 00:00:43.350250,0.5,5.2399078789356945,0.8952042628774423

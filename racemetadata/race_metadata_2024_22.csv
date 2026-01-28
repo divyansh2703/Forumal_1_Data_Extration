@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_22_R,2024,22,las_vegas,Las Vegas,United States,2024-11-23,50,0 days 00:00:44.782000,0.0,6.144842321825017,0.6878048780487804

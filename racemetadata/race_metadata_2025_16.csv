@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_16_R,2025,16,monza,Monza,Italy,2025-09-07,53,0 days 00:00:49.640000,0.3333333333333333,5.739539555167959,0.8301675977653631

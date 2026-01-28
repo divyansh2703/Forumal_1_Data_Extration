@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_15_R,2023,15,marina_bay,Marina Bay,Singapore,2023-09-17,62,0 days 00:00:58.127000,1.0,4.8890855596052285,0.859704641350211

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2020_12_R,2020,12,portimo,Portimão,Portugal,2020-10-25,66,0 days 00:00:55.984000,0.0,4.618592128324487,0.8154106689246401

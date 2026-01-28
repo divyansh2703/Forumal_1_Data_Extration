@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_19_R,2025,19,austin,Austin,United States,2025-10-19,56,0 days 00:00:44.612000,0.5,5.447211073798767,0.8572961373390557

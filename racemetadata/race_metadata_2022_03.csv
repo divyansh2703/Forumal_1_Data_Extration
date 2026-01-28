@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_03_R,2022,3,melbourne,Melbourne,Australia,2022-04-10,58,0 days 00:00:44.346000,0.6666666666666666,5.203799858904902,0.8142681426814268

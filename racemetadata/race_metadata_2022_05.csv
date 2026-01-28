@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_05_R,2022,5,miami,Miami,United States,2022-05-08,57,0 days 00:00:43.425000,0.5,5.324903262193179,0.8190148911798396

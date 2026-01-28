@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_09_R,2023,9,spielberg,Spielberg,Austria,2023-07-02,71,0 days 00:01:07.766000,0.6666666666666666,4.292981858482043,0.8371040723981901

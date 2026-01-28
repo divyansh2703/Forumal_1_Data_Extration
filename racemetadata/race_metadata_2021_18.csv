@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_18_R,2021,18,mexico_city,Mexico City,Mexico,2021-11-07,71,0 days 00:00:45.840000,0.5,4.242276373005859,0.9105263157894736

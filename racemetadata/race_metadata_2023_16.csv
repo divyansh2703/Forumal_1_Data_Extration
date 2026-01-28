@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_16_R,2023,16,suzuka,Suzuka,Japan,2023-09-24,53,0 days 00:00:47.346000,1.0,5.775543803993126,0.7706821480406386

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_08_R,2019,8,le_castellet,Le Castellet,France,2019-06-23,53,0 days 00:00:55.479000,0.0,5.805085855582603,0.8485169491525424

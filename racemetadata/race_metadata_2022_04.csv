@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_04_R,2022,4,imola,Imola,Italy,2022-04-24,63,0 days 00:01:21.949000,1.0,4.865582118192364,0.93687374749499

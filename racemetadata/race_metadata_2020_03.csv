@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2020_03_R,2020,3,budapest,Budapest,Hungary,2020-07-19,70,0 days 00:00:51.550000,0.0,4.352222293748958,0.8880658436213992

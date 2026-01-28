@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_16_R,2022,16,monza,Monza,Italy,2022-09-11,47,0 days 00:00:51.202500,0.3333333333333333,5.758425562713267,0.7640891218872871

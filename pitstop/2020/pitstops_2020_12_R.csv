@@ -1,0 +1,26 @@
+race_id,season,lap_number,driver_id,team_id,pit_stop_number,pit_entry_time,pit_exit_time,pit_lane_time,stationary_time,tyre_compound_before,tyre_compound_after,tyre_age_before
+2020_12_R,2020,19,albon,red_bull,1,0 days 01:00:08.826000,0 days 01:00:35.113000,0 days 00:00:26.287000,,SOFT,MEDIUM,24
+2020_12_R,2020,46,albon,red_bull,2,0 days 01:37:42.314000,0 days 01:38:08.312000,0 days 00:00:25.998000,,MEDIUM,SOFT,32
+2020_12_R,2020,41,bottas,mercedes,1,0 days 01:29:26.909000,0 days 01:29:53.413000,0 days 00:00:26.504000,,MEDIUM,HARD,44
+2020_12_R,2020,28,gasly,alphatauri,1,0 days 01:12:25.250000,0 days 01:12:52.486000,0 days 00:00:27.236000,,SOFT,MEDIUM,32
+2020_12_R,2020,28,giovinazzi,alfa,1,0 days 01:12:49.392000,0 days 01:13:15.842000,0 days 00:00:26.450000,,MEDIUM,HARD,28
+2020_12_R,2020,26,grosjean,haas,1,0 days 01:10:03.249000,0 days 01:10:30.203000,0 days 00:00:26.954000,,MEDIUM,HARD,26
+2020_12_R,2020,40,hamilton,mercedes,1,0 days 01:27:56.096000,0 days 01:28:23.264000,0 days 00:00:27.168000,,MEDIUM,HARD,45
+2020_12_R,2020,25,kvyat,alphatauri,1,0 days 01:08:37.273000,0 days 01:09:04.512000,0 days 00:00:27.239000,,MEDIUM,HARD,25
+2020_12_R,2020,55,kvyat,alphatauri,2,0 days 01:50:35.773000,0 days 01:51:08.526000,0 days 00:00:32.753000,,HARD,SOFT,31
+2020_12_R,2020,24,latifi,williams,1,0 days 01:07:22.169000,0 days 01:07:50.879000,0 days 00:00:28.710000,,MEDIUM,HARD,24
+2020_12_R,2020,34,leclerc,ferrari,1,0 days 01:20:18.735000,0 days 01:20:45.683000,0 days 00:00:26.948000,,MEDIUM,HARD,39
+2020_12_R,2020,31,kevin_magnussen,haas,1,0 days 01:17:07.724000,0 days 01:17:35.076000,0 days 00:00:27.352000,,HARD,MEDIUM,31
+2020_12_R,2020,18,norris,mclaren,1,0 days 00:58:41.622000,0 days 00:59:16.419000,0 days 00:00:34.797000,,SOFT,HARD,22
+2020_12_R,2020,43,norris,mclaren,2,0 days 01:33:47.755000,0 days 01:34:15.505000,0 days 00:00:27.750000,,HARD,MEDIUM,25
+2020_12_R,2020,53,ocon,renault,1,0 days 01:46:46.902000,0 days 01:47:15.338000,0 days 00:00:28.436000,,MEDIUM,SOFT,53
+2020_12_R,2020,1,perez,racing_point,1,0 days 00:34:54.617000,0 days 00:35:20.742000,0 days 00:00:26.125000,,SOFT,MEDIUM,5
+2020_12_R,2020,45,perez,racing_point,2,0 days 01:35:48.944000,0 days 01:36:15.599000,0 days 00:00:26.655000,,MEDIUM,SOFT,44
+2020_12_R,2020,11,raikkonen,alfa,1,0 days 00:48:58.202000,0 days 00:49:27.299000,0 days 00:00:29.097000,,SOFT,MEDIUM,11
+2020_12_R,2020,14,ricciardo,renault,1,0 days 00:53:07.679000,0 days 00:53:34.599000,0 days 00:00:26.920000,,SOFT,MEDIUM,19
+2020_12_R,2020,36,russell,williams,1,0 days 01:23:48.494000,0 days 01:24:21.466000,0 days 00:00:32.972000,,MEDIUM,HARD,36
+2020_12_R,2020,26,sainz,mclaren,1,0 days 01:09:44.791000,0 days 01:10:12.070000,0 days 00:00:27.279000,,SOFT,MEDIUM,31
+2020_12_R,2020,18,stroll,racing_point,1,0 days 00:58:51.880000,0 days 00:59:28.220000,0 days 00:00:36.340000,,MEDIUM,HARD,18
+2020_12_R,2020,34,stroll,racing_point,2,0 days 01:21:47.494000,0 days 01:22:24.988000,0 days 00:00:37.494000,,HARD,SOFT,16
+2020_12_R,2020,23,max_verstappen,red_bull,1,0 days 01:05:13.316000,0 days 01:05:39.702000,0 days 00:00:26.386000,,SOFT,MEDIUM,27
+2020_12_R,2020,27,vettel,ferrari,1,0 days 01:11:16.548000,0 days 01:11:40.554000,0 days 00:00:24.006000,,MEDIUM,HARD,31

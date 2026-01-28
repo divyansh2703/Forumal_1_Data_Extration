@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_11_R,2022,11,spielberg,Spielberg,Austria,2022-07-10,71,0 days 00:00:43.678500,0.3333333333333333,4.281870867278321,0.7652329749103943

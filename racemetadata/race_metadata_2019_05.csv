@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_05_R,2019,5,barcelona,Barcelona,Spain,2019-05-12,66,0 days 00:00:47.219000,1.0,4.616099492066335,0.8867041198501873

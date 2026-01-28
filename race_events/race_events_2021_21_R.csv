@@ -1,0 +1,30 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2021_21_R,2021,13,50,red_flag,red flag
+2021_21_R,2021,9,9,safety_car,
+2021_21_R,2021,9,10,safety_car,
+2021_21_R,2021,10,10,safety_car,
+2021_21_R,2021,10,11,safety_car,
+2021_21_R,2021,10,16,safety_car,safety car deployed
+2021_21_R,2021,11,11,safety_car,
+2021_21_R,2021,11,12,safety_car,
+2021_21_R,2021,12,12,safety_car,
+2021_21_R,2021,12,13,safety_car,
+2021_21_R,2021,13,13,safety_car,
+2021_21_R,2021,23,23,virtual_safety_car,
+2021_21_R,2021,23,24,virtual_safety_car,virtual safety car deployed
+2021_21_R,2021,24,24,virtual_safety_car,
+2021_21_R,2021,26,27,virtual_safety_car,
+2021_21_R,2021,27,27,virtual_safety_car,
+2021_21_R,2021,27,28,virtual_safety_car,virtual safety car deployed
+2021_21_R,2021,28,28,virtual_safety_car,
+2021_21_R,2021,29,29,virtual_safety_car,
+2021_21_R,2021,29,30,virtual_safety_car,
+2021_21_R,2021,29,33,virtual_safety_car,virtual safety car deployed
+2021_21_R,2021,30,30,virtual_safety_car,
+2021_21_R,2021,30,31,virtual_safety_car,
+2021_21_R,2021,31,31,virtual_safety_car,
+2021_21_R,2021,31,32,virtual_safety_car,
+2021_21_R,2021,32,32,virtual_safety_car,
+2021_21_R,2021,33,33,virtual_safety_car,
+2021_21_R,2021,35,35,virtual_safety_car,
+2021_21_R,2021,36,36,virtual_safety_car,virtual safety car deployed

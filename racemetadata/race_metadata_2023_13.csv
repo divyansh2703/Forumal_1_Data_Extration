@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_13_R,2023,13,zandvoort,Zandvoort,Netherlands,2023-08-27,72,0 days 00:00:58.362000,0.5,4.248942218312169,0.7611056268509377

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_17_R,2022,17,marina_bay,Marina Bay,Singapore,2022-10-02,59,0 days 00:00:41.753000,1.0,4.994902567045694,0.9038461538461539

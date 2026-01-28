@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_05_R,2021,5,monte_carlo,Monte Carlo,Monaco,2021-05-23,78,0 days 00:00:44.829000,0.0,3.277841087896158,0.9611650485436893

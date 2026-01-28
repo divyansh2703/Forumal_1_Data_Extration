@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_09_R,2024,9,montral,Montréal,Canada,2024-06-09,70,0 days 00:01:14.421000,1.0,4.274943949539094,0.8512562814070352

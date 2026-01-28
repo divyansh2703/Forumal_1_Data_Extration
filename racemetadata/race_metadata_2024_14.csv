@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_14_R,2024,14,spafrancorchamps,Spa-Francorchamps,Belgium,2024-07-28,44,0 days 00:00:42.952500,0.5,6.942930249140648,0.7219973009446694

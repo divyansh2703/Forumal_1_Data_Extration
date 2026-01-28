@@ -1,0 +1,26 @@
+race_id,season,lap_number,driver_id,team_id,pit_stop_number,pit_entry_time,pit_exit_time,pit_lane_time,stationary_time,tyre_compound_before,tyre_compound_after,tyre_age_before
+2022_05_R,2022,16,albon,williams,1,0 days 01:28:12.324000,0 days 01:28:32.376000,0 days 00:00:20.052000,,MEDIUM,HARD,16
+2022_05_R,2022,15,alonso,alpine,1,0 days 01:26:23.587000,0 days 01:26:45.183000,0 days 00:00:21.596000,,MEDIUM,HARD,15
+2022_05_R,2022,26,bottas,alfa,1,0 days 01:43:35.430000,0 days 01:43:55.037000,0 days 00:00:19.607000,,MEDIUM,HARD,26
+2022_05_R,2022,16,gasly,alphatauri,1,0 days 01:27:56.946000,0 days 01:28:16.446000,0 days 00:00:19.500000,,MEDIUM,HARD,16
+2022_05_R,2022,40,gasly,alphatauri,2,0 days 02:06:44.273000,0 days 02:07:03.268000,0 days 00:00:18.995000,,HARD,SOFT,24
+2022_05_R,2022,22,hamilton,mercedes,1,0 days 01:37:24.139000,0 days 01:37:42.922000,0 days 00:00:18.783000,,MEDIUM,HARD,22
+2022_05_R,2022,34,latifi,williams,1,0 days 01:57:20.731000,0 days 01:57:39.906000,0 days 00:00:19.175000,,HARD,MEDIUM,34
+2022_05_R,2022,24,leclerc,ferrari,1,0 days 01:40:03.399000,0 days 01:40:23.117000,0 days 00:00:19.718000,,MEDIUM,HARD,24
+2022_05_R,2022,12,kevin_magnussen,haas,1,0 days 01:21:43.488000,0 days 01:22:03.224000,0 days 00:00:19.736000,,MEDIUM,HARD,12
+2022_05_R,2022,42,kevin_magnussen,haas,2,0 days 02:10:35.012000,0 days 02:10:55.661000,0 days 00:00:20.649000,,HARD,MEDIUM,30
+2022_05_R,2022,14,mick_schumacher,haas,1,0 days 01:24:55.369000,0 days 01:25:15.779000,0 days 00:00:20.410000,,MEDIUM,HARD,14
+2022_05_R,2022,54,mick_schumacher,haas,2,0 days 02:32:44.169000,0 days 02:33:16.554000,0 days 00:00:32.385000,,HARD,MEDIUM,40
+2022_05_R,2022,18,norris,mclaren,1,0 days 01:31:13.595000,0 days 01:31:33.523000,0 days 00:00:19.928000,,MEDIUM,HARD,18
+2022_05_R,2022,41,ocon,alpine,1,0 days 02:08:21.857000,0 days 02:08:40.885000,0 days 00:00:19.028000,,HARD,SOFT,41
+2022_05_R,2022,27,perez,red_bull,1,0 days 01:45:00.956000,0 days 01:45:19.517000,0 days 00:00:18.561000,,MEDIUM,HARD,27
+2022_05_R,2022,41,perez,red_bull,2,0 days 02:07:39.178000,0 days 02:07:57.644000,0 days 00:00:18.466000,,HARD,MEDIUM,14
+2022_05_R,2022,30,ricciardo,mclaren,1,0 days 01:50:25.788000,0 days 01:50:45.294000,0 days 00:00:19.506000,,MEDIUM,HARD,30
+2022_05_R,2022,41,ricciardo,mclaren,2,0 days 02:08:49.964000,0 days 02:09:09.290000,0 days 00:00:19.326000,,HARD,SOFT,11
+2022_05_R,2022,40,russell,mercedes,1,0 days 02:05:53.686000,0 days 02:06:12.702000,0 days 00:00:19.016000,,HARD,MEDIUM,40
+2022_05_R,2022,27,sainz,ferrari,1,0 days 01:44:52.247000,0 days 01:45:14.291000,0 days 00:00:22.044000,,MEDIUM,HARD,27
+2022_05_R,2022,40,stroll,aston_martin,1,0 days 02:06:29.012000,0 days 02:06:48.100000,0 days 00:00:19.088000,,HARD,MEDIUM,42
+2022_05_R,2022,11,tsunoda,alphatauri,1,0 days 01:20:11.665000,0 days 01:20:30.513000,0 days 00:00:18.848000,,MEDIUM,HARD,11
+2022_05_R,2022,41,tsunoda,alphatauri,2,0 days 02:09:44.075000,0 days 02:10:03.564000,0 days 00:00:19.489000,,HARD,SOFT,30
+2022_05_R,2022,26,max_verstappen,red_bull,1,0 days 01:43:05.289000,0 days 01:43:24.108000,0 days 00:00:18.819000,,MEDIUM,HARD,26
+2022_05_R,2022,41,vettel,aston_martin,1,0 days 02:08:43.170000,0 days 02:09:03.031000,0 days 00:00:19.861000,,HARD,MEDIUM,43

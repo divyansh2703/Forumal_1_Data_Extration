@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_08_R,2021,8,spielberg,Spielberg,Austria,2021-06-27,71,0 days 00:00:42.003500,0.0,4.3008999570770605,0.8775847808105872

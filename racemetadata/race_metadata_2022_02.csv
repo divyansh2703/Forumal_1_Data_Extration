@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_02_R,2022,2,jeddah,Jeddah,Saudi Arabia,2022-03-27,50,0 days 00:00:47.429000,1.0,6.088582699216297,0.8296875

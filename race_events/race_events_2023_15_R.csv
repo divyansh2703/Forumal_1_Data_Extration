@@ -1,0 +1,16 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2023_15_R,2023,62,62,red_flag,chequered flag
+2023_15_R,2023,19,19,safety_car,
+2023_15_R,2023,20,20,safety_car,
+2023_15_R,2023,20,21,safety_car,
+2023_15_R,2023,20,22,safety_car,safety car deployed
+2023_15_R,2023,21,21,safety_car,
+2023_15_R,2023,21,22,safety_car,
+2023_15_R,2023,22,22,safety_car,
+2023_15_R,2023,43,43,virtual_safety_car,
+2023_15_R,2023,43,44,virtual_safety_car,
+2023_15_R,2023,44,44,virtual_safety_car,
+2023_15_R,2023,44,45,virtual_safety_car,virtual safety car deployed
+2023_15_R,2023,45,45,virtual_safety_car,
+2023_15_R,2023,50,50,virtual_safety_car,pit exit incident involving cars 11 (per) and 23 (alb) noted - vsc infringement
+2023_15_R,2023,51,51,virtual_safety_car,fia stewards: pit exit incident involving cars 11 (per) and 23 (alb) will be investigated after the race - vsc infringement

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_02_R,2025,2,shanghai,Shanghai,China,2025-03-23,56,0 days 00:00:46.825000,0.0,5.393269055626283,0.8215725806451613

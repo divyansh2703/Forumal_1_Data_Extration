@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_02_R,2019,2,sakhir,Sakhir,Bahrain,2019-03-31,54,0 days 00:00:49.576500,1.0,5.384276087296068,0.8002159827213823

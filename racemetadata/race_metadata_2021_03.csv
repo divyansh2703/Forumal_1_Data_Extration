@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_03_R,2021,3,portimo,Portimão,Portugal,2021-05-02,66,0 days 00:01:50.018500,1.0,4.634364016805266,0.8735955056179775

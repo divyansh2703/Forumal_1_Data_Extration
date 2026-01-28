@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_02_R,2024,2,jeddah,Jeddah,Saudi Arabia,2024-03-09,50,0 days 00:00:56.065000,1.0,6.102219316220231,0.8987499999999999

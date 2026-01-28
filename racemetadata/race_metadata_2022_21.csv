@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_21_R,2022,21,so_paulo,São Paulo,Brazil,2022-11-13,71,0 days 00:00:46.611000,1.0,4.242276887009104,0.7358288770053476

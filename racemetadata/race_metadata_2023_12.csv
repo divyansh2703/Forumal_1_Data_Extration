@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_12_R,2023,12,spafrancorchamps,Spa-Francorchamps,Belgium,2023-07-30,44,0 days 00:00:42.292000,0.0,6.9479211979554805,0.7259887005649718

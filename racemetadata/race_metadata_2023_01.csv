@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_01_R,2023,1,sakhir,Sakhir,Bahrain,2023-03-05,57,0 days 00:00:51.783500,0.5,5.386129399610213,0.8138238573021181

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_19_R,2022,19,austin,Austin,United States,2022-10-23,56,0 days 00:00:44.955500,0.5,5.449586420318073,0.7163781624500666

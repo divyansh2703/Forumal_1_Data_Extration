@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_07_R,2022,7,monaco,Monaco,Monaco,2022-05-29,64,0 days 00:01:15.111000,1.0,3.274350299502707,0.909853249475891

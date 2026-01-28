@@ -1,0 +1,4 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2022_07_R,2022,1,1,red_flag,RED FLAG
+2022_07_R,2022,30,30,red_flag,RED FLAG
+2022_07_R,2022,64,64,red_flag,CHEQUERED FLAG

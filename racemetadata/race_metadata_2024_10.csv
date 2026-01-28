@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_10_R,2024,10,barcelona,Barcelona,Spain,2024-06-23,66,0 days 00:00:44.792000,0.0,4.619623125173915,0.7734899328859061

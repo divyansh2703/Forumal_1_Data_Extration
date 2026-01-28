@@ -1,0 +1,23 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2020_04_R,2020,52,52,red_flag,chequered flag
+2020_04_R,2020,2,2,safety_car,
+2020_04_R,2020,2,3,safety_car,
+2020_04_R,2020,2,35,safety_car,safety car deployed
+2020_04_R,2020,3,3,safety_car,
+2020_04_R,2020,3,4,safety_car,
+2020_04_R,2020,4,4,safety_car,
+2020_04_R,2020,4,5,safety_car,
+2020_04_R,2020,5,5,safety_car,
+2020_04_R,2020,12,12,safety_car,
+2020_04_R,2020,12,13,safety_car,
+2020_04_R,2020,13,13,safety_car,
+2020_04_R,2020,13,14,safety_car,
+2020_04_R,2020,14,14,safety_car,
+2020_04_R,2020,14,15,safety_car,
+2020_04_R,2020,15,15,safety_car,
+2020_04_R,2020,15,16,safety_car,
+2020_04_R,2020,16,16,safety_car,
+2020_04_R,2020,16,17,safety_car,
+2020_04_R,2020,17,17,safety_car,
+2020_04_R,2020,17,18,safety_car,
+2020_04_R,2020,18,18,safety_car,

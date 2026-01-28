@@ -1,0 +1,25 @@
+race_id,season,lap_number,driver_id,team_id,pit_stop_number,pit_entry_time,pit_exit_time,pit_lane_time,stationary_time,tyre_compound_before,tyre_compound_after,tyre_age_before
+2019_12_R,2019,28,albon,toro_rosso,1,0 days 01:12:18.876000,0 days 01:12:42.520000,0 days 00:00:23.644000,,MEDIUM,HARD,28
+2019_12_R,2019,5,bottas,mercedes,1,0 days 00:39:59.158000,0 days 00:40:32.633000,0 days 00:00:33.475000,,MEDIUM,HARD,8
+2019_12_R,2019,46,bottas,mercedes,2,0 days 01:37:12.281000,0 days 01:37:34,0 days 00:00:21.719000,,HARD,MEDIUM,41
+2019_12_R,2019,28,gasly,red_bull,1,0 days 01:12:02.932000,0 days 01:12:24.980000,0 days 00:00:22.048000,,MEDIUM,HARD,31
+2019_12_R,2019,15,giovinazzi,alfa,1,0 days 00:54:26.260000,0 days 00:54:49.448000,0 days 00:00:23.188000,,MEDIUM,HARD,15
+2019_12_R,2019,19,grosjean,haas,1,0 days 00:59:46.154000,0 days 01:00:07.994000,0 days 00:00:21.840000,,SOFT,HARD,22
+2019_12_R,2019,31,hamilton,mercedes,1,0 days 01:15:16.009000,0 days 01:15:39.077000,0 days 00:00:23.068000,,MEDIUM,HARD,34
+2019_12_R,2019,48,hamilton,mercedes,2,0 days 01:38:26.659000,0 days 01:38:46.426000,0 days 00:00:19.767000,,HARD,HARD,17
+2019_12_R,2019,36,hulkenberg,renault,1,0 days 01:23:28.350000,0 days 01:23:50.115000,0 days 00:00:21.765000,,MEDIUM,SOFT,36
+2019_12_R,2019,18,kubica,williams,1,0 days 00:58:45.250000,0 days 00:59:07.004000,0 days 00:00:21.754000,,MEDIUM,HARD,18
+2019_12_R,2019,21,kvyat,toro_rosso,1,0 days 01:02:36.283000,0 days 01:03:00.693000,0 days 00:00:24.410000,,MEDIUM,HARD,21
+2019_12_R,2019,27,leclerc,ferrari,1,0 days 01:10:10.258000,0 days 01:10:31.822000,0 days 00:00:21.564000,,MEDIUM,HARD,30
+2019_12_R,2019,38,kevin_magnussen,haas,1,0 days 01:26:21.863000,0 days 01:26:43.477000,0 days 00:00:21.614000,,MEDIUM,SOFT,38
+2019_12_R,2019,28,norris,mclaren,1,0 days 01:12:00.938000,0 days 01:12:27.002000,0 days 00:00:26.064000,,SOFT,HARD,31
+2019_12_R,2019,18,perez,racing_point,1,0 days 00:58:24.337000,0 days 00:58:46.072000,0 days 00:00:21.735000,,MEDIUM,HARD,18
+2019_12_R,2019,29,raikkonen,alfa,1,0 days 01:13:24.378000,0 days 01:13:46.540000,0 days 00:00:22.162000,,SOFT,MEDIUM,32
+2019_12_R,2019,46,ricciardo,renault,1,0 days 01:37:29.110000,0 days 01:37:51.663000,0 days 00:00:22.553000,,HARD,SOFT,46
+2019_12_R,2019,16,russell,williams,1,0 days 00:55:48.174000,0 days 00:56:09.518000,0 days 00:00:21.344000,,MEDIUM,HARD,16
+2019_12_R,2019,29,sainz,mclaren,1,0 days 01:13:20.707000,0 days 01:13:42.585000,0 days 00:00:21.878000,,SOFT,HARD,32
+2019_12_R,2019,16,stroll,racing_point,1,0 days 00:55:49.645000,0 days 00:56:11.706000,0 days 00:00:22.061000,,MEDIUM,HARD,16
+2019_12_R,2019,50,stroll,racing_point,2,0 days 01:43:45.730000,0 days 01:44:07.295000,0 days 00:00:21.565000,,HARD,SOFT,34
+2019_12_R,2019,25,max_verstappen,red_bull,1,0 days 01:07:00.320000,0 days 01:07:22.056000,0 days 00:00:21.736000,,MEDIUM,HARD,28
+2019_12_R,2019,67,max_verstappen,red_bull,2,0 days 02:03:53.303000,0 days 02:04:14.235000,0 days 00:00:20.932000,,HARD,SOFT,42
+2019_12_R,2019,39,vettel,ferrari,1,0 days 01:26:54.147000,0 days 01:27:18.949000,0 days 00:00:24.802000,,MEDIUM,SOFT,42

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_06_R,2024,6,miami,Miami,United States,2024-05-05,57,0 days 00:00:50.221000,1.0,5.337104624785857,0.853551912568306

@@ -1,0 +1,1588 @@
+race_id,season,lap_start,lap_end,event_type,cause,source_file
+2019_01_R,2019,58,58,red_flag,chequered flag,race_events_2019_01_R.csv
+2019_02_R,2019,57,57,red_flag,chequered flag,race_events_2019_02_R.csv
+2019_02_R,2019,53,53,safety_car,,race_events_2019_02_R.csv
+2019_02_R,2019,54,54,safety_car,,race_events_2019_02_R.csv
+2019_02_R,2019,54,55,safety_car,,race_events_2019_02_R.csv
+2019_02_R,2019,55,55,safety_car,safety car deployed,race_events_2019_02_R.csv
+2019_02_R,2019,55,56,safety_car,,race_events_2019_02_R.csv
+2019_02_R,2019,56,56,safety_car,,race_events_2019_02_R.csv
+2019_02_R,2019,56,57,safety_car,,race_events_2019_02_R.csv
+2019_02_R,2019,57,57,safety_car,,race_events_2019_02_R.csv
+2019_03_R,2019,56,56,red_flag,chequered flag,race_events_2019_03_R.csv
+2019_03_R,2019,1,1,virtual_safety_car,,race_events_2019_03_R.csv
+2019_03_R,2019,1,2,virtual_safety_car,virtual safety car deployed,race_events_2019_03_R.csv
+2019_03_R,2019,2,2,virtual_safety_car,,race_events_2019_03_R.csv
+2019_04_R,2019,51,51,red_flag,chequered flag,race_events_2019_04_R.csv
+2019_04_R,2019,38,38,virtual_safety_car,,race_events_2019_04_R.csv
+2019_04_R,2019,39,39,virtual_safety_car,,race_events_2019_04_R.csv
+2019_04_R,2019,39,40,virtual_safety_car,,race_events_2019_04_R.csv
+2019_04_R,2019,40,40,virtual_safety_car,,race_events_2019_04_R.csv
+2019_04_R,2019,40,41,virtual_safety_car,virtual safety car deployed,race_events_2019_04_R.csv
+2019_04_R,2019,41,41,virtual_safety_car,,race_events_2019_04_R.csv
+2019_05_R,2019,66,66,red_flag,chequered flag,race_events_2019_05_R.csv
+2019_05_R,2019,44,44,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,45,45,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,45,46,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,46,46,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,46,47,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,46,52,safety_car,safety car deployed,race_events_2019_05_R.csv
+2019_05_R,2019,47,47,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,47,48,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,48,48,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,48,49,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,49,49,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,49,50,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,50,50,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,50,51,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,51,51,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,51,52,safety_car,,race_events_2019_05_R.csv
+2019_05_R,2019,52,52,safety_car,,race_events_2019_05_R.csv
+2019_06_R,2019,78,78,red_flag,chequered flag,race_events_2019_06_R.csv
+2019_06_R,2019,10,10,safety_car,,race_events_2019_06_R.csv
+2019_06_R,2019,10,11,safety_car,,race_events_2019_06_R.csv
+2019_06_R,2019,11,11,safety_car,,race_events_2019_06_R.csv
+2019_06_R,2019,11,12,safety_car,,race_events_2019_06_R.csv
+2019_06_R,2019,11,14,safety_car,safety car deployed,race_events_2019_06_R.csv
+2019_06_R,2019,12,12,safety_car,,race_events_2019_06_R.csv
+2019_06_R,2019,12,13,safety_car,,race_events_2019_06_R.csv
+2019_06_R,2019,13,13,safety_car,,race_events_2019_06_R.csv
+2019_06_R,2019,13,14,safety_car,,race_events_2019_06_R.csv
+2019_06_R,2019,14,14,safety_car,,race_events_2019_06_R.csv
+2019_07_R,2019,70,70,red_flag,chequered flag,race_events_2019_07_R.csv
+2019_08_R,2019,53,53,red_flag,chequered flag,race_events_2019_08_R.csv
+2019_08_R,2019,48,48,virtual_safety_car,,race_events_2019_08_R.csv
+2019_08_R,2019,49,49,virtual_safety_car,,race_events_2019_08_R.csv
+2019_08_R,2019,49,50,virtual_safety_car,,race_events_2019_08_R.csv
+2019_08_R,2019,50,50,virtual_safety_car,virtual safety car deployed,race_events_2019_08_R.csv
+2019_08_R,2019,51,51,virtual_safety_car,,race_events_2019_08_R.csv
+2019_09_R,2019,71,71,red_flag,chequered flag,race_events_2019_09_R.csv
+2019_10_R,2019,52,52,red_flag,chequered flag,race_events_2019_10_R.csv
+2019_10_R,2019,20,20,safety_car,,race_events_2019_10_R.csv
+2019_10_R,2019,20,21,safety_car,,race_events_2019_10_R.csv
+2019_10_R,2019,20,23,safety_car,safety car deployed,race_events_2019_10_R.csv
+2019_10_R,2019,21,21,safety_car,,race_events_2019_10_R.csv
+2019_10_R,2019,21,22,safety_car,,race_events_2019_10_R.csv
+2019_10_R,2019,22,22,safety_car,,race_events_2019_10_R.csv
+2019_10_R,2019,22,23,safety_car,,race_events_2019_10_R.csv
+2019_10_R,2019,23,23,safety_car,,race_events_2019_10_R.csv
+2019_11_R,2019,64,64,red_flag,chequered flag,race_events_2019_11_R.csv
+2019_11_R,2019,1,1,safety_car,formation laps will commence on time at 15:10 behind the safety car,race_events_2019_11_R.csv
+2019_11_R,2019,2,2,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,2,3,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,3,3,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,3,4,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,3,59,safety_car,safety car deployed,race_events_2019_11_R.csv
+2019_11_R,2019,4,4,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,27,27,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,28,28,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,28,29,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,29,29,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,29,30,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,30,30,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,30,31,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,31,31,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,31,32,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,32,32,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,32,33,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,33,33,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,40,40,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,41,41,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,41,42,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,42,42,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,42,43,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,43,43,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,43,44,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,44,44,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,44,45,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,45,45,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,56,56,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,56,57,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,57,57,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,57,58,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,58,58,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,58,59,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,59,59,safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,14,14,virtual_safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,14,15,virtual_safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,15,15,virtual_safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,15,16,virtual_safety_car,virtual safety car deployed,race_events_2019_11_R.csv
+2019_11_R,2019,16,16,virtual_safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,26,26,virtual_safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,27,27,virtual_safety_car,,race_events_2019_11_R.csv
+2019_11_R,2019,28,28,virtual_safety_car,virtual safety car deployed,race_events_2019_11_R.csv
+2019_12_R,2019,70,70,red_flag,chequered flag,race_events_2019_12_R.csv
+2019_13_R,2019,44,44,red_flag,chequered flag,race_events_2019_13_R.csv
+2019_13_R,2019,1,1,safety_car,,race_events_2019_13_R.csv
+2019_13_R,2019,1,2,safety_car,,race_events_2019_13_R.csv
+2019_13_R,2019,1,4,safety_car,safety car deployed,race_events_2019_13_R.csv
+2019_13_R,2019,2,2,safety_car,,race_events_2019_13_R.csv
+2019_13_R,2019,2,3,safety_car,,race_events_2019_13_R.csv
+2019_13_R,2019,3,3,safety_car,,race_events_2019_13_R.csv
+2019_13_R,2019,3,4,safety_car,,race_events_2019_13_R.csv
+2019_13_R,2019,4,4,safety_car,,race_events_2019_13_R.csv
+2019_14_R,2019,53,53,red_flag,chequered flag,race_events_2019_14_R.csv
+2019_14_R,2019,27,27,virtual_safety_car,,race_events_2019_14_R.csv
+2019_14_R,2019,28,28,virtual_safety_car,,race_events_2019_14_R.csv
+2019_14_R,2019,29,29,virtual_safety_car,virtual safety car deployed,race_events_2019_14_R.csv
+2019_14_R,2019,29,30,virtual_safety_car,,race_events_2019_14_R.csv
+2019_14_R,2019,30,30,virtual_safety_car,,race_events_2019_14_R.csv
+2019_14_R,2019,31,31,virtual_safety_car,virtual safety car deployed,race_events_2019_14_R.csv
+2019_15_R,2019,61,61,red_flag,chequered flag,race_events_2019_15_R.csv
+2019_15_R,2019,35,35,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,36,36,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,36,37,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,36,51,safety_car,safety car deployed,race_events_2019_15_R.csv
+2019_15_R,2019,37,37,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,37,38,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,38,38,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,38,39,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,39,39,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,39,40,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,40,40,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,44,44,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,44,45,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,45,45,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,45,46,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,46,46,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,46,47,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,47,47,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,50,50,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,50,51,safety_car,,race_events_2019_15_R.csv
+2019_15_R,2019,51,51,safety_car,,race_events_2019_15_R.csv
+2019_16_R,2019,53,53,red_flag,chequered flag,race_events_2019_16_R.csv
+2019_16_R,2019,1,1,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,1,2,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,1,32,safety_car,safety car deployed,race_events_2019_16_R.csv
+2019_16_R,2019,2,2,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,2,3,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,3,3,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,28,28,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,29,29,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,29,30,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,30,30,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,30,31,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,31,31,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,31,32,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,32,32,safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,27,27,virtual_safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,27,28,virtual_safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,28,28,virtual_safety_car,,race_events_2019_16_R.csv
+2019_16_R,2019,28,29,virtual_safety_car,virtual safety car deployed,race_events_2019_16_R.csv
+2019_16_R,2019,29,29,virtual_safety_car,,race_events_2019_16_R.csv
+2019_17_R,2019,53,53,red_flag,chequered flag,race_events_2019_17_R.csv
+2019_18_R,2019,71,71,red_flag,chequered flag,race_events_2019_18_R.csv
+2019_18_R,2019,1,1,virtual_safety_car,,race_events_2019_18_R.csv
+2019_18_R,2019,1,2,virtual_safety_car,,race_events_2019_18_R.csv
+2019_18_R,2019,1,3,virtual_safety_car,virtual safety car deployed,race_events_2019_18_R.csv
+2019_18_R,2019,2,2,virtual_safety_car,,race_events_2019_18_R.csv
+2019_18_R,2019,2,3,virtual_safety_car,,race_events_2019_18_R.csv
+2019_18_R,2019,3,3,virtual_safety_car,,race_events_2019_18_R.csv
+2019_19_R,2019,56,56,red_flag,chequered flag,race_events_2019_19_R.csv
+2019_20_R,2019,71,71,red_flag,chequered flag,race_events_2019_20_R.csv
+2019_20_R,2019,51,51,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,52,52,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,53,53,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,54,54,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,54,55,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,54,69,safety_car,safety car deployed,race_events_2019_20_R.csv
+2019_20_R,2019,55,55,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,55,56,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,56,56,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,56,57,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,57,57,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,57,58,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,58,58,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,58,59,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,59,59,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,65,65,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,66,66,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,66,67,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,67,67,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,67,68,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,68,68,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,68,69,safety_car,,race_events_2019_20_R.csv
+2019_20_R,2019,69,69,safety_car,,race_events_2019_20_R.csv
+2019_21_R,2019,55,55,red_flag,chequered flag,race_events_2019_21_R.csv
+2020_01_R,2020,71,71,red_flag,chequered flag,race_events_2020_01_R.csv
+2020_01_R,2020,20,20,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,21,21,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,22,22,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,23,23,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,24,24,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,24,25,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,25,25,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,25,26,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,26,26,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,26,27,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,26,60,safety_car,safety car deployed,race_events_2020_01_R.csv
+2020_01_R,2020,27,27,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,28,28,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,28,29,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,29,29,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,29,30,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,30,30,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,46,46,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,47,47,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,48,48,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,49,49,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,50,50,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,50,51,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,51,51,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,51,52,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,52,52,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,52,53,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,53,53,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,53,54,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,54,54,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,54,55,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,55,55,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,55,56,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,56,56,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,56,57,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,57,57,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,57,58,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,58,58,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,58,59,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,59,59,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,59,60,safety_car,,race_events_2020_01_R.csv
+2020_01_R,2020,60,60,safety_car,,race_events_2020_01_R.csv
+2020_02_R,2020,71,71,red_flag,chequered flag,race_events_2020_02_R.csv
+2020_02_R,2020,1,1,safety_car,,race_events_2020_02_R.csv
+2020_02_R,2020,1,2,safety_car,,race_events_2020_02_R.csv
+2020_02_R,2020,1,3,safety_car,safety car deployed,race_events_2020_02_R.csv
+2020_02_R,2020,2,2,safety_car,,race_events_2020_02_R.csv
+2020_02_R,2020,2,3,safety_car,,race_events_2020_02_R.csv
+2020_02_R,2020,3,3,safety_car,,race_events_2020_02_R.csv
+2020_03_R,2020,70,70,red_flag,chequered flag,race_events_2020_03_R.csv
+2020_04_R,2020,52,52,red_flag,chequered flag,race_events_2020_04_R.csv
+2020_04_R,2020,2,2,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,2,3,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,2,35,safety_car,safety car deployed,race_events_2020_04_R.csv
+2020_04_R,2020,3,3,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,3,4,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,4,4,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,4,5,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,5,5,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,12,12,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,12,13,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,13,13,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,13,14,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,14,14,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,14,15,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,15,15,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,15,16,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,16,16,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,16,17,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,17,17,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,17,18,safety_car,,race_events_2020_04_R.csv
+2020_04_R,2020,18,18,safety_car,,race_events_2020_04_R.csv
+2020_05_R,2020,52,52,red_flag,chequered flag,race_events_2020_05_R.csv
+2020_06_R,2020,66,66,red_flag,chequered flag,race_events_2020_06_R.csv
+2020_07_R,2020,44,44,red_flag,chequered flag,race_events_2020_07_R.csv
+2020_07_R,2020,10,10,safety_car,,race_events_2020_07_R.csv
+2020_07_R,2020,10,11,safety_car,,race_events_2020_07_R.csv
+2020_07_R,2020,11,11,safety_car,,race_events_2020_07_R.csv
+2020_07_R,2020,11,12,safety_car,,race_events_2020_07_R.csv
+2020_07_R,2020,11,14,safety_car,safety car deployed,race_events_2020_07_R.csv
+2020_07_R,2020,12,12,safety_car,,race_events_2020_07_R.csv
+2020_07_R,2020,12,13,safety_car,,race_events_2020_07_R.csv
+2020_07_R,2020,13,13,safety_car,,race_events_2020_07_R.csv
+2020_07_R,2020,13,14,safety_car,,race_events_2020_07_R.csv
+2020_07_R,2020,14,14,safety_car,,race_events_2020_07_R.csv
+2020_08_R,2020,26,53,red_flag,red flag,race_events_2020_08_R.csv
+2020_08_R,2020,18,18,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,19,19,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,20,20,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,20,21,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,20,27,safety_car,safety car deployed,race_events_2020_08_R.csv
+2020_08_R,2020,21,21,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,21,22,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,22,22,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,22,23,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,23,23,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,24,24,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,25,25,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,25,26,safety_car,,race_events_2020_08_R.csv
+2020_08_R,2020,26,26,safety_car,,race_events_2020_08_R.csv
+2020_09_R,2020,8,59,red_flag,red flag,race_events_2020_09_R.csv
+2020_09_R,2020,1,1,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,1,2,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,1,46,safety_car,safety car deployed,race_events_2020_09_R.csv
+2020_09_R,2020,2,2,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,2,3,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,3,3,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,3,4,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,4,4,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,4,5,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,5,5,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,5,6,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,6,6,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,6,7,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,7,7,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,7,8,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,8,8,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,42,42,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,43,43,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,43,44,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,44,44,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,44,45,safety_car,,race_events_2020_09_R.csv
+2020_09_R,2020,45,45,safety_car,,race_events_2020_09_R.csv
+2020_10_R,2020,53,53,red_flag,chequered flag,race_events_2020_10_R.csv
+2020_10_R,2020,1,1,safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,1,2,safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,1,5,safety_car,safety car deployed,race_events_2020_10_R.csv
+2020_10_R,2020,2,2,safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,2,3,safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,3,3,safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,3,4,safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,4,4,safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,4,5,safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,5,5,safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,42,42,virtual_safety_car,,race_events_2020_10_R.csv
+2020_10_R,2020,43,43,virtual_safety_car,virtual safety car deployed,race_events_2020_10_R.csv
+2020_11_R,2020,60,60,red_flag,chequered flag,race_events_2020_11_R.csv
+2020_11_R,2020,43,43,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,44,44,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,44,45,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,45,45,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,45,46,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,45,49,safety_car,safety car deployed,race_events_2020_11_R.csv
+2020_11_R,2020,46,46,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,46,47,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,47,47,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,47,48,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,48,48,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,48,49,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,49,49,safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,15,15,virtual_safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,16,16,virtual_safety_car,,race_events_2020_11_R.csv
+2020_11_R,2020,16,17,virtual_safety_car,virtual safety car deployed,race_events_2020_11_R.csv
+2020_11_R,2020,17,17,virtual_safety_car,,race_events_2020_11_R.csv
+2020_12_R,2020,66,66,red_flag,chequered flag,race_events_2020_12_R.csv
+2020_13_R,2020,63,63,red_flag,chequered flag,race_events_2020_13_R.csv
+2020_13_R,2020,50,50,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,50,51,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,51,51,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,51,52,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,51,57,safety_car,safety car deployed,race_events_2020_13_R.csv
+2020_13_R,2020,52,52,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,52,53,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,53,53,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,53,54,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,54,54,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,54,55,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,55,55,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,55,56,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,56,56,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,56,57,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,57,57,safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,29,29,virtual_safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,29,30,virtual_safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,30,30,virtual_safety_car,,race_events_2020_13_R.csv
+2020_13_R,2020,30,31,virtual_safety_car,virtual safety car deployed,race_events_2020_13_R.csv
+2020_13_R,2020,31,31,virtual_safety_car,,race_events_2020_13_R.csv
+2020_14_R,2020,58,58,red_flag,chequered flag,race_events_2020_14_R.csv
+2020_14_R,2020,12,12,virtual_safety_car,,race_events_2020_14_R.csv
+2020_14_R,2020,13,13,virtual_safety_car,,race_events_2020_14_R.csv
+2020_14_R,2020,13,15,virtual_safety_car,virtual safety car deployed,race_events_2020_14_R.csv
+2020_14_R,2020,14,14,virtual_safety_car,,race_events_2020_14_R.csv
+2020_14_R,2020,15,15,virtual_safety_car,,race_events_2020_14_R.csv
+2020_15_R,2020,1,57,red_flag,red flag,race_events_2020_15_R.csv
+2020_15_R,2020,1,1,safety_car,safety car through the pit lane,race_events_2020_15_R.csv
+2020_15_R,2020,2,2,safety_car,safety car will enter pits: standing start,race_events_2020_15_R.csv
+2020_15_R,2020,3,3,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,3,4,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,3,55,safety_car,safety car deployed,race_events_2020_15_R.csv
+2020_15_R,2020,4,4,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,4,5,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,5,5,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,5,6,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,6,6,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,6,7,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,7,7,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,7,8,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,8,8,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,53,53,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,53,54,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,54,54,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,55,55,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,55,56,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,56,56,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,56,57,safety_car,,race_events_2020_15_R.csv
+2020_15_R,2020,57,57,safety_car,,race_events_2020_15_R.csv
+2020_16_R,2020,87,87,red_flag,chequered flag,race_events_2020_16_R.csv
+2020_16_R,2020,1,1,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,1,2,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,1,68,safety_car,safety car deployed,race_events_2020_16_R.csv
+2020_16_R,2020,2,2,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,2,3,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,3,3,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,3,4,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,4,4,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,4,5,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,5,5,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,5,6,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,6,6,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,60,60,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,61,61,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,61,62,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,62,62,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,62,63,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,63,63,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,63,64,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,64,64,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,64,65,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,65,65,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,65,66,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,66,66,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,66,67,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,67,67,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,67,68,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,68,68,safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,53,53,virtual_safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,54,54,virtual_safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,54,55,virtual_safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,55,55,virtual_safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,55,56,virtual_safety_car,virtual safety car deployed,race_events_2020_16_R.csv
+2020_16_R,2020,56,56,virtual_safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,59,59,virtual_safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,60,60,virtual_safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,61,61,virtual_safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,61,62,virtual_safety_car,,race_events_2020_16_R.csv
+2020_16_R,2020,62,62,virtual_safety_car,virtual safety car deployed,race_events_2020_16_R.csv
+2020_17_R,2020,55,55,red_flag,chequered flag,race_events_2020_17_R.csv
+2020_17_R,2020,11,11,safety_car,,race_events_2020_17_R.csv
+2020_17_R,2020,11,12,safety_car,,race_events_2020_17_R.csv
+2020_17_R,2020,11,13,safety_car,safety car deployed,race_events_2020_17_R.csv
+2020_17_R,2020,12,12,safety_car,,race_events_2020_17_R.csv
+2020_17_R,2020,12,13,safety_car,,race_events_2020_17_R.csv
+2020_17_R,2020,13,13,safety_car,,race_events_2020_17_R.csv
+2020_17_R,2020,9,9,virtual_safety_car,,race_events_2020_17_R.csv
+2020_17_R,2020,10,10,virtual_safety_car,virtual safety car deployed,race_events_2020_17_R.csv
+2020_17_R,2020,10,11,virtual_safety_car,,race_events_2020_17_R.csv
+2020_17_R,2020,11,11,virtual_safety_car,,race_events_2020_17_R.csv
+2021_01_R,2021,56,56,red_flag,chequered flag,race_events_2021_01_R.csv
+2021_01_R,2021,1,1,safety_car,,race_events_2021_01_R.csv
+2021_01_R,2021,1,2,safety_car,,race_events_2021_01_R.csv
+2021_01_R,2021,1,3,safety_car,safety car deployed,race_events_2021_01_R.csv
+2021_01_R,2021,2,2,safety_car,,race_events_2021_01_R.csv
+2021_01_R,2021,2,3,safety_car,,race_events_2021_01_R.csv
+2021_01_R,2021,3,3,safety_car,,race_events_2021_01_R.csv
+2021_01_R,2021,4,4,virtual_safety_car,,race_events_2021_01_R.csv
+2021_01_R,2021,4,5,virtual_safety_car,virtual safety car deployed,race_events_2021_01_R.csv
+2021_01_R,2021,5,5,virtual_safety_car,,race_events_2021_01_R.csv
+2021_02_R,2021,33,63,red_flag,red flag,race_events_2021_02_R.csv
+2021_02_R,2021,1,1,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,1,2,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,2,2,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,2,3,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,2,34,safety_car,safety car deployed,race_events_2021_02_R.csv
+2021_02_R,2021,3,3,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,3,4,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,4,4,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,4,5,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,5,5,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,5,6,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,6,6,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,29,29,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,30,30,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,31,31,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,32,32,safety_car,,race_events_2021_02_R.csv
+2021_02_R,2021,33,33,safety_car,,race_events_2021_02_R.csv
+2021_03_R,2021,66,66,red_flag,chequered flag,race_events_2021_03_R.csv
+2021_03_R,2021,2,2,safety_car,,race_events_2021_03_R.csv
+2021_03_R,2021,2,3,safety_car,,race_events_2021_03_R.csv
+2021_03_R,2021,2,6,safety_car,safety car deployed,race_events_2021_03_R.csv
+2021_03_R,2021,3,3,safety_car,,race_events_2021_03_R.csv
+2021_03_R,2021,3,4,safety_car,,race_events_2021_03_R.csv
+2021_03_R,2021,4,4,safety_car,,race_events_2021_03_R.csv
+2021_03_R,2021,4,5,safety_car,,race_events_2021_03_R.csv
+2021_03_R,2021,5,5,safety_car,,race_events_2021_03_R.csv
+2021_03_R,2021,5,6,safety_car,,race_events_2021_03_R.csv
+2021_03_R,2021,6,6,safety_car,,race_events_2021_03_R.csv
+2021_04_R,2021,66,66,red_flag,chequered flag,race_events_2021_04_R.csv
+2021_04_R,2021,8,8,safety_car,,race_events_2021_04_R.csv
+2021_04_R,2021,8,9,safety_car,,race_events_2021_04_R.csv
+2021_04_R,2021,8,10,safety_car,safety car deployed,race_events_2021_04_R.csv
+2021_04_R,2021,9,9,safety_car,,race_events_2021_04_R.csv
+2021_04_R,2021,9,10,safety_car,,race_events_2021_04_R.csv
+2021_04_R,2021,10,10,safety_car,,race_events_2021_04_R.csv
+2021_05_R,2021,78,78,red_flag,chequered flag,race_events_2021_05_R.csv
+2021_06_R,2021,48,51,red_flag,red flag,race_events_2021_06_R.csv
+2021_06_R,2021,30,30,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,30,31,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,31,31,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,31,32,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,31,47,safety_car,safety car deployed,race_events_2021_06_R.csv
+2021_06_R,2021,32,32,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,32,33,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,33,33,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,33,34,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,34,34,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,34,35,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,35,35,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,46,46,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,47,47,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,47,48,safety_car,,race_events_2021_06_R.csv
+2021_06_R,2021,48,48,safety_car,,race_events_2021_06_R.csv
+2021_07_R,2021,53,53,red_flag,chequered flag,race_events_2021_07_R.csv
+2021_08_R,2021,71,71,red_flag,chequered flag,race_events_2021_08_R.csv
+2021_09_R,2021,71,71,red_flag,chequered flag,race_events_2021_09_R.csv
+2021_09_R,2021,1,1,safety_car,,race_events_2021_09_R.csv
+2021_09_R,2021,1,2,safety_car,,race_events_2021_09_R.csv
+2021_09_R,2021,1,7,safety_car,safety car deployed,race_events_2021_09_R.csv
+2021_09_R,2021,2,2,safety_car,,race_events_2021_09_R.csv
+2021_09_R,2021,2,3,safety_car,,race_events_2021_09_R.csv
+2021_09_R,2021,3,3,safety_car,,race_events_2021_09_R.csv
+2021_10_R,2021,2,52,red_flag,red flag,race_events_2021_10_R.csv
+2021_10_R,2021,1,1,safety_car,,race_events_2021_10_R.csv
+2021_10_R,2021,1,2,safety_car,,race_events_2021_10_R.csv
+2021_10_R,2021,1,3,safety_car,safety car deployed,race_events_2021_10_R.csv
+2021_10_R,2021,2,2,safety_car,,race_events_2021_10_R.csv
+2021_11_R,2021,2,70,red_flag,red flag,race_events_2021_11_R.csv
+2021_11_R,2021,1,1,safety_car,safety car deployed,race_events_2021_11_R.csv
+2021_11_R,2021,1,2,safety_car,,race_events_2021_11_R.csv
+2021_11_R,2021,2,2,safety_car,,race_events_2021_11_R.csv
+2021_12_R,2021,1,3,red_flag,red flag,race_events_2021_12_R.csv
+2021_12_R,2021,1,1,safety_car,formation lap will be started behind the safety car,race_events_2021_12_R.csv
+2021_14_R,2021,53,53,red_flag,chequered flag,race_events_2021_14_R.csv
+2021_14_R,2021,25,25,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,25,26,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,26,26,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,26,27,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,26,30,safety_car,safety car deployed,race_events_2021_14_R.csv
+2021_14_R,2021,27,27,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,27,28,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,28,28,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,28,29,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,29,29,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,29,30,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,30,30,safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,1,1,virtual_safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,1,2,virtual_safety_car,virtual safety car deployed,race_events_2021_14_R.csv
+2021_14_R,2021,2,2,virtual_safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,43,43,virtual_safety_car,,race_events_2021_14_R.csv
+2021_14_R,2021,44,44,virtual_safety_car,virtual safety car deployed,race_events_2021_14_R.csv
+2021_15_R,2021,53,53,red_flag,chequered flag,race_events_2021_15_R.csv
+2021_16_R,2021,58,58,red_flag,chequered flag,race_events_2021_16_R.csv
+2021_17_R,2021,56,56,red_flag,chequered flag,race_events_2021_17_R.csv
+2021_17_R,2021,26,26,virtual_safety_car,,race_events_2021_17_R.csv
+2021_17_R,2021,27,27,virtual_safety_car,,race_events_2021_17_R.csv
+2021_17_R,2021,28,28,virtual_safety_car,virtual safety car deployed,race_events_2021_17_R.csv
+2021_18_R,2021,71,71,red_flag,chequered flag,race_events_2021_18_R.csv
+2021_18_R,2021,1,1,safety_car,,race_events_2021_18_R.csv
+2021_18_R,2021,1,2,safety_car,,race_events_2021_18_R.csv
+2021_18_R,2021,1,4,safety_car,safety car deployed,race_events_2021_18_R.csv
+2021_18_R,2021,2,2,safety_car,,race_events_2021_18_R.csv
+2021_18_R,2021,2,3,safety_car,,race_events_2021_18_R.csv
+2021_18_R,2021,3,3,safety_car,,race_events_2021_18_R.csv
+2021_18_R,2021,3,4,safety_car,,race_events_2021_18_R.csv
+2021_18_R,2021,4,4,safety_car,,race_events_2021_18_R.csv
+2021_19_R,2021,71,71,red_flag,chequered flag,race_events_2021_19_R.csv
+2021_19_R,2021,5,5,safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,6,6,safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,6,7,safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,6,9,safety_car,safety car deployed,race_events_2021_19_R.csv
+2021_19_R,2021,7,7,safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,7,8,safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,8,8,safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,8,9,safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,9,9,safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,11,11,virtual_safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,12,12,virtual_safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,12,13,virtual_safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,12,14,virtual_safety_car,virtual safety car deployed,race_events_2021_19_R.csv
+2021_19_R,2021,13,13,virtual_safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,13,14,virtual_safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,14,14,virtual_safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,29,29,virtual_safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,30,30,virtual_safety_car,,race_events_2021_19_R.csv
+2021_19_R,2021,30,31,virtual_safety_car,virtual safety car deployed,race_events_2021_19_R.csv
+2021_19_R,2021,31,31,virtual_safety_car,,race_events_2021_19_R.csv
+2021_20_R,2021,57,57,red_flag,chequered flag,race_events_2021_20_R.csv
+2021_20_R,2021,53,53,virtual_safety_car,,race_events_2021_20_R.csv
+2021_20_R,2021,54,54,virtual_safety_car,,race_events_2021_20_R.csv
+2021_20_R,2021,55,55,virtual_safety_car,,race_events_2021_20_R.csv
+2021_20_R,2021,55,56,virtual_safety_car,,race_events_2021_20_R.csv
+2021_20_R,2021,55,57,virtual_safety_car,virtual safety car deployed,race_events_2021_20_R.csv
+2021_20_R,2021,56,56,virtual_safety_car,,race_events_2021_20_R.csv
+2021_20_R,2021,57,57,virtual_safety_car,,race_events_2021_20_R.csv
+2021_21_R,2021,13,50,red_flag,red flag,race_events_2021_21_R.csv
+2021_21_R,2021,9,9,safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,9,10,safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,10,10,safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,10,11,safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,10,16,safety_car,safety car deployed,race_events_2021_21_R.csv
+2021_21_R,2021,11,11,safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,11,12,safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,12,12,safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,12,13,safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,13,13,safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,23,23,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,23,24,virtual_safety_car,virtual safety car deployed,race_events_2021_21_R.csv
+2021_21_R,2021,24,24,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,26,27,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,27,27,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,27,28,virtual_safety_car,virtual safety car deployed,race_events_2021_21_R.csv
+2021_21_R,2021,28,28,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,29,29,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,29,30,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,29,33,virtual_safety_car,virtual safety car deployed,race_events_2021_21_R.csv
+2021_21_R,2021,30,30,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,30,31,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,31,31,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,31,32,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,32,32,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,33,33,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,35,35,virtual_safety_car,,race_events_2021_21_R.csv
+2021_21_R,2021,36,36,virtual_safety_car,virtual safety car deployed,race_events_2021_21_R.csv
+2021_22_R,2021,58,58,red_flag,chequered flag,race_events_2021_22_R.csv
+2021_22_R,2021,52,52,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,53,53,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,53,54,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,53,57,safety_car,safety car deployed,race_events_2021_22_R.csv
+2021_22_R,2021,54,54,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,54,55,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,55,55,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,55,56,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,56,56,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,56,57,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,57,57,safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,35,35,virtual_safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,35,36,virtual_safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,36,36,virtual_safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,36,37,virtual_safety_car,virtual safety car deployed,race_events_2021_22_R.csv
+2021_22_R,2021,37,37,virtual_safety_car,,race_events_2021_22_R.csv
+2021_22_R,2021,38,38,virtual_safety_car,,race_events_2021_22_R.csv
+2022_01_R,2022,57,57,red_flag,chequered flag,race_events_2022_01_R.csv
+2022_01_R,2022,44,44,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,45,45,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,45,46,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,46,46,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,46,47,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,46,50,safety_car,safety car deployed,race_events_2022_01_R.csv
+2022_01_R,2022,47,47,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,47,48,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,48,48,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,48,49,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,49,49,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,49,50,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,50,50,safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,44,44,virtual_safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,45,45,virtual_safety_car,,race_events_2022_01_R.csv
+2022_01_R,2022,46,46,virtual_safety_car,virtual safety car deployed,race_events_2022_01_R.csv
+2022_02_R,2022,50,50,red_flag,chequered flag,race_events_2022_02_R.csv
+2022_02_R,2022,16,16,safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,16,17,safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,16,30,safety_car,safety car deployed,race_events_2022_02_R.csv
+2022_02_R,2022,17,17,safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,17,18,safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,18,18,safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,18,19,safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,19,19,safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,19,20,safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,20,20,safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,16,16,virtual_safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,16,41,virtual_safety_car,virtual safety car deployed,race_events_2022_02_R.csv
+2022_02_R,2022,36,36,virtual_safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,37,37,virtual_safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,38,38,virtual_safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,38,39,virtual_safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,39,39,virtual_safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,39,40,virtual_safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,40,40,virtual_safety_car,,race_events_2022_02_R.csv
+2022_02_R,2022,41,41,virtual_safety_car,,race_events_2022_02_R.csv
+2022_03_R,2022,58,58,red_flag,chequered flag,race_events_2022_03_R.csv
+2022_03_R,2022,3,3,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,3,4,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,3,35,safety_car,safety car deployed,race_events_2022_03_R.csv
+2022_03_R,2022,4,4,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,4,5,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,5,5,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,5,6,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,6,6,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,23,23,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,23,24,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,24,24,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,24,25,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,25,25,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,25,26,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,26,26,safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,3,3,virtual_safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,3,40,virtual_safety_car,virtual safety car deployed,race_events_2022_03_R.csv
+2022_03_R,2022,39,39,virtual_safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,39,40,virtual_safety_car,,race_events_2022_03_R.csv
+2022_03_R,2022,40,40,virtual_safety_car,,race_events_2022_03_R.csv
+2022_04_R,2022,63,63,red_flag,chequered flag,race_events_2022_04_R.csv
+2022_04_R,2022,1,1,safety_car,,race_events_2022_04_R.csv
+2022_04_R,2022,1,2,safety_car,,race_events_2022_04_R.csv
+2022_04_R,2022,1,4,safety_car,safety car deployed,race_events_2022_04_R.csv
+2022_04_R,2022,2,2,safety_car,,race_events_2022_04_R.csv
+2022_04_R,2022,2,3,safety_car,,race_events_2022_04_R.csv
+2022_04_R,2022,3,3,safety_car,,race_events_2022_04_R.csv
+2022_04_R,2022,3,4,safety_car,,race_events_2022_04_R.csv
+2022_04_R,2022,4,4,safety_car,,race_events_2022_04_R.csv
+2022_05_R,2022,57,57,red_flag,chequered flag,race_events_2022_05_R.csv
+2022_05_R,2022,40,40,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,41,41,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,41,42,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,41,46,safety_car,safety car deployed,race_events_2022_05_R.csv
+2022_05_R,2022,42,42,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,42,43,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,43,43,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,43,44,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,44,44,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,44,45,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,45,45,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,45,46,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,46,46,safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,39,39,virtual_safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,40,40,virtual_safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,40,41,virtual_safety_car,,race_events_2022_05_R.csv
+2022_05_R,2022,41,41,virtual_safety_car,virtual safety car deployed,race_events_2022_05_R.csv
+2022_06_R,2022,66,66,red_flag,chequered flag,race_events_2022_06_R.csv
+2022_07_R,2022,1,64,red_flag,red flag,race_events_2022_07_R.csv
+2022_07_R,2022,1,1,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,1,32,safety_car,formation lap will be started behind the safety car,race_events_2022_07_R.csv
+2022_07_R,2022,2,2,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,25,25,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,26,26,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,27,27,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,27,28,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,28,28,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,28,29,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,29,29,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,29,30,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,30,30,safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,25,25,virtual_safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,25,26,virtual_safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,26,26,virtual_safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,26,27,virtual_safety_car,,race_events_2022_07_R.csv
+2022_07_R,2022,27,27,virtual_safety_car,virtual safety car deployed,race_events_2022_07_R.csv
+2022_08_R,2022,51,51,red_flag,chequered flag,race_events_2022_08_R.csv
+2022_08_R,2022,9,9,virtual_safety_car,,race_events_2022_08_R.csv
+2022_08_R,2022,9,10,virtual_safety_car,virtual safety car deployed,race_events_2022_08_R.csv
+2022_08_R,2022,10,10,virtual_safety_car,,race_events_2022_08_R.csv
+2022_08_R,2022,32,32,virtual_safety_car,,race_events_2022_08_R.csv
+2022_08_R,2022,33,33,virtual_safety_car,,race_events_2022_08_R.csv
+2022_08_R,2022,33,34,virtual_safety_car,,race_events_2022_08_R.csv
+2022_08_R,2022,33,35,virtual_safety_car,virtual safety car deployed,race_events_2022_08_R.csv
+2022_08_R,2022,34,34,virtual_safety_car,,race_events_2022_08_R.csv
+2022_08_R,2022,35,35,virtual_safety_car,,race_events_2022_08_R.csv
+2022_09_R,2022,70,70,red_flag,chequered flag,race_events_2022_09_R.csv
+2022_09_R,2022,48,48,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,49,49,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,49,50,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,49,64,safety_car,safety car deployed,race_events_2022_09_R.csv
+2022_09_R,2022,50,50,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,50,51,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,51,51,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,51,52,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,52,52,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,52,53,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,53,53,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,53,54,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,54,54,safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,8,8,virtual_safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,9,9,virtual_safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,9,10,virtual_safety_car,virtual safety car deployed,race_events_2022_09_R.csv
+2022_09_R,2022,10,10,virtual_safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,19,19,virtual_safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,19,20,virtual_safety_car,,race_events_2022_09_R.csv
+2022_09_R,2022,20,20,virtual_safety_car,virtual safety car deployed,race_events_2022_09_R.csv
+2022_09_R,2022,21,21,virtual_safety_car,,race_events_2022_09_R.csv
+2022_10_R,2022,1,52,red_flag,red flag,race_events_2022_10_R.csv
+2022_10_R,2022,2,2,safety_car,safety car will enter pits: standing start,race_events_2022_10_R.csv
+2022_10_R,2022,38,38,safety_car,,race_events_2022_10_R.csv
+2022_10_R,2022,38,39,safety_car,,race_events_2022_10_R.csv
+2022_10_R,2022,39,39,safety_car,,race_events_2022_10_R.csv
+2022_10_R,2022,39,40,safety_car,,race_events_2022_10_R.csv
+2022_10_R,2022,39,42,safety_car,safety car deployed,race_events_2022_10_R.csv
+2022_10_R,2022,40,40,safety_car,,race_events_2022_10_R.csv
+2022_10_R,2022,40,41,safety_car,,race_events_2022_10_R.csv
+2022_10_R,2022,41,41,safety_car,,race_events_2022_10_R.csv
+2022_10_R,2022,41,42,safety_car,,race_events_2022_10_R.csv
+2022_10_R,2022,42,42,safety_car,,race_events_2022_10_R.csv
+2022_11_R,2022,71,71,red_flag,chequered flag,race_events_2022_11_R.csv
+2022_11_R,2022,57,57,virtual_safety_car,,race_events_2022_11_R.csv
+2022_11_R,2022,57,58,virtual_safety_car,,race_events_2022_11_R.csv
+2022_11_R,2022,58,58,virtual_safety_car,,race_events_2022_11_R.csv
+2022_11_R,2022,58,59,virtual_safety_car,virtual safety car deployed,race_events_2022_11_R.csv
+2022_11_R,2022,59,59,virtual_safety_car,,race_events_2022_11_R.csv
+2022_11_R,2022,60,60,virtual_safety_car,,race_events_2022_11_R.csv
+2022_12_R,2022,53,53,red_flag,chequered flag,race_events_2022_12_R.csv
+2022_12_R,2022,18,18,safety_car,,race_events_2022_12_R.csv
+2022_12_R,2022,18,19,safety_car,,race_events_2022_12_R.csv
+2022_12_R,2022,18,20,safety_car,safety car deployed,race_events_2022_12_R.csv
+2022_12_R,2022,19,19,safety_car,,race_events_2022_12_R.csv
+2022_12_R,2022,19,20,safety_car,,race_events_2022_12_R.csv
+2022_12_R,2022,20,20,safety_car,,race_events_2022_12_R.csv
+2022_12_R,2022,49,49,virtual_safety_car,,race_events_2022_12_R.csv
+2022_12_R,2022,50,50,virtual_safety_car,virtual safety car deployed,race_events_2022_12_R.csv
+2022_12_R,2022,53,53,virtual_safety_car,virtual safety car deployed,race_events_2022_12_R.csv
+2022_13_R,2022,70,70,red_flag,chequered flag,race_events_2022_13_R.csv
+2022_13_R,2022,1,1,virtual_safety_car,,race_events_2022_13_R.csv
+2022_13_R,2022,1,2,virtual_safety_car,,race_events_2022_13_R.csv
+2022_13_R,2022,2,2,virtual_safety_car,,race_events_2022_13_R.csv
+2022_13_R,2022,2,3,virtual_safety_car,virtual safety car deployed,race_events_2022_13_R.csv
+2022_13_R,2022,3,3,virtual_safety_car,,race_events_2022_13_R.csv
+2022_13_R,2022,66,66,virtual_safety_car,,race_events_2022_13_R.csv
+2022_13_R,2022,67,67,virtual_safety_car,,race_events_2022_13_R.csv
+2022_13_R,2022,67,68,virtual_safety_car,,race_events_2022_13_R.csv
+2022_13_R,2022,68,68,virtual_safety_car,,race_events_2022_13_R.csv
+2022_13_R,2022,68,69,virtual_safety_car,virtual safety car deployed,race_events_2022_13_R.csv
+2022_13_R,2022,69,69,virtual_safety_car,,race_events_2022_13_R.csv
+2022_14_R,2022,44,44,red_flag,chequered flag,race_events_2022_14_R.csv
+2022_14_R,2022,2,2,safety_car,,race_events_2022_14_R.csv
+2022_14_R,2022,2,3,safety_car,,race_events_2022_14_R.csv
+2022_14_R,2022,2,4,safety_car,safety car deployed,race_events_2022_14_R.csv
+2022_14_R,2022,3,3,safety_car,,race_events_2022_14_R.csv
+2022_14_R,2022,3,4,safety_car,,race_events_2022_14_R.csv
+2022_14_R,2022,4,4,safety_car,,race_events_2022_14_R.csv
+2022_15_R,2022,72,72,red_flag,chequered flag,race_events_2022_15_R.csv
+2022_15_R,2022,54,54,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,55,55,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,56,56,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,56,57,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,56,60,safety_car,safety car deployed,race_events_2022_15_R.csv
+2022_15_R,2022,57,57,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,57,58,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,58,58,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,58,59,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,59,59,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,59,60,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,60,60,safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,46,46,virtual_safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,47,47,virtual_safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,47,48,virtual_safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,48,48,virtual_safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,48,50,virtual_safety_car,virtual safety car deployed,race_events_2022_15_R.csv
+2022_15_R,2022,49,49,virtual_safety_car,,race_events_2022_15_R.csv
+2022_15_R,2022,50,50,virtual_safety_car,,race_events_2022_15_R.csv
+2022_16_R,2022,53,53,red_flag,chequered flag,race_events_2022_16_R.csv
+2022_16_R,2022,46,46,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,47,47,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,47,48,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,48,48,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,48,49,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,48,53,safety_car,safety car deployed,race_events_2022_16_R.csv
+2022_16_R,2022,49,49,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,49,50,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,50,50,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,50,51,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,51,51,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,51,52,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,52,52,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,52,53,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,53,53,safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,11,11,virtual_safety_car,,race_events_2022_16_R.csv
+2022_16_R,2022,12,12,virtual_safety_car,virtual safety car deployed,race_events_2022_16_R.csv
+2022_16_R,2022,13,13,virtual_safety_car,,race_events_2022_16_R.csv
+2022_17_R,2022,59,59,red_flag,chequered flag,race_events_2022_17_R.csv
+2022_17_R,2022,7,7,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,8,8,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,8,9,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,8,51,safety_car,safety car deployed,race_events_2022_17_R.csv
+2022_17_R,2022,9,9,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,9,10,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,10,10,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,35,35,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,35,36,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,36,36,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,36,37,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,37,37,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,37,38,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,38,38,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,38,39,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,39,39,safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,21,21,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,21,22,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,22,22,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,22,23,virtual_safety_car,virtual safety car deployed,race_events_2022_17_R.csv
+2022_17_R,2022,23,23,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,25,25,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,26,26,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,26,27,virtual_safety_car,virtual safety car deployed,race_events_2022_17_R.csv
+2022_17_R,2022,27,27,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,27,28,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,28,28,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,28,29,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,28,30,virtual_safety_car,virtual safety car deployed,race_events_2022_17_R.csv
+2022_17_R,2022,29,29,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,29,30,virtual_safety_car,,race_events_2022_17_R.csv
+2022_17_R,2022,30,30,virtual_safety_car,,race_events_2022_17_R.csv
+2022_18_R,2022,2,28,red_flag,red flag,race_events_2022_18_R.csv
+2022_18_R,2022,1,1,safety_car,,race_events_2022_18_R.csv
+2022_18_R,2022,1,2,safety_car,,race_events_2022_18_R.csv
+2022_18_R,2022,1,5,safety_car,safety car deployed,race_events_2022_18_R.csv
+2022_18_R,2022,2,2,safety_car,,race_events_2022_18_R.csv
+2022_19_R,2022,56,56,red_flag,chequered flag,race_events_2022_19_R.csv
+2022_19_R,2022,18,18,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,18,19,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,18,31,safety_car,safety car deployed,race_events_2022_19_R.csv
+2022_19_R,2022,19,19,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,19,20,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,20,20,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,20,21,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,21,21,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,21,22,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,22,22,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,22,23,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,23,23,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,23,24,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,24,24,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,24,25,safety_car,,race_events_2022_19_R.csv
+2022_19_R,2022,25,25,safety_car,,race_events_2022_19_R.csv
+2022_20_R,2022,71,71,red_flag,chequered flag,race_events_2022_20_R.csv
+2022_20_R,2022,63,63,virtual_safety_car,,race_events_2022_20_R.csv
+2022_20_R,2022,64,64,virtual_safety_car,,race_events_2022_20_R.csv
+2022_20_R,2022,65,65,virtual_safety_car,,race_events_2022_20_R.csv
+2022_20_R,2022,65,66,virtual_safety_car,virtual safety car deployed,race_events_2022_20_R.csv
+2022_20_R,2022,66,66,virtual_safety_car,,race_events_2022_20_R.csv
+2022_21_R,2022,1,1,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,1,2,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,1,71,safety_car,safety car deployed,race_events_2022_21_R.csv
+2022_21_R,2022,2,2,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,2,3,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,3,3,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,3,4,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,4,4,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,4,5,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,5,5,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,5,6,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,6,6,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,53,53,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,54,54,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,54,55,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,55,55,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,55,56,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,56,56,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,56,57,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,57,57,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,57,58,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,58,58,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,58,59,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,59,59,safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,52,52,virtual_safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,53,53,virtual_safety_car,virtual safety car deployed,race_events_2022_21_R.csv
+2022_21_R,2022,53,54,virtual_safety_car,,race_events_2022_21_R.csv
+2022_21_R,2022,54,54,virtual_safety_car,,race_events_2022_21_R.csv
+2022_22_R,2022,58,58,red_flag,chequered flag,race_events_2022_22_R.csv
+2023_01_R,2023,57,57,red_flag,chequered flag,race_events_2023_01_R.csv
+2023_01_R,2023,40,40,virtual_safety_car,,race_events_2023_01_R.csv
+2023_01_R,2023,40,41,virtual_safety_car,,race_events_2023_01_R.csv
+2023_01_R,2023,41,41,virtual_safety_car,,race_events_2023_01_R.csv
+2023_01_R,2023,41,42,virtual_safety_car,virtual safety car deployed,race_events_2023_01_R.csv
+2023_01_R,2023,42,42,virtual_safety_car,,race_events_2023_01_R.csv
+2023_02_R,2023,50,50,red_flag,chequered flag,race_events_2023_02_R.csv
+2023_02_R,2023,17,17,safety_car,,race_events_2023_02_R.csv
+2023_02_R,2023,18,18,safety_car,,race_events_2023_02_R.csv
+2023_02_R,2023,18,19,safety_car,,race_events_2023_02_R.csv
+2023_02_R,2023,18,20,safety_car,safety car deployed,race_events_2023_02_R.csv
+2023_02_R,2023,19,19,safety_car,,race_events_2023_02_R.csv
+2023_02_R,2023,19,20,safety_car,,race_events_2023_02_R.csv
+2023_02_R,2023,20,20,safety_car,,race_events_2023_02_R.csv
+2023_03_R,2023,8,58,red_flag,red flag,race_events_2023_03_R.csv
+2023_03_R,2023,1,1,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,1,2,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,1,58,safety_car,safety car deployed,race_events_2023_03_R.csv
+2023_03_R,2023,2,2,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,2,3,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,3,3,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,7,7,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,7,8,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,8,8,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,18,18,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,53,53,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,53,54,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,54,54,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,54,55,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,55,55,safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,18,18,virtual_safety_car,,race_events_2023_03_R.csv
+2023_03_R,2023,18,19,virtual_safety_car,virtual safety car deployed,race_events_2023_03_R.csv
+2023_03_R,2023,19,19,virtual_safety_car,,race_events_2023_03_R.csv
+2023_04_R,2023,51,51,red_flag,chequered flag,race_events_2023_04_R.csv
+2023_04_R,2023,10,10,safety_car,,race_events_2023_04_R.csv
+2023_04_R,2023,11,11,safety_car,,race_events_2023_04_R.csv
+2023_04_R,2023,11,12,safety_car,,race_events_2023_04_R.csv
+2023_04_R,2023,11,13,safety_car,safety car deployed,race_events_2023_04_R.csv
+2023_04_R,2023,12,12,safety_car,,race_events_2023_04_R.csv
+2023_04_R,2023,12,13,safety_car,,race_events_2023_04_R.csv
+2023_04_R,2023,13,13,safety_car,,race_events_2023_04_R.csv
+2023_05_R,2023,57,57,red_flag,chequered flag,race_events_2023_05_R.csv
+2023_06_R,2023,78,78,red_flag,chequered flag,race_events_2023_06_R.csv
+2023_07_R,2023,66,66,red_flag,chequered flag,race_events_2023_07_R.csv
+2023_08_R,2023,70,70,red_flag,chequered flag,race_events_2023_08_R.csv
+2023_08_R,2023,12,12,safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,12,13,safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,12,16,safety_car,safety car deployed,race_events_2023_08_R.csv
+2023_08_R,2023,13,13,safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,13,14,safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,14,14,safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,14,15,safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,15,15,safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,15,16,safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,16,16,safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,7,7,virtual_safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,7,8,virtual_safety_car,,race_events_2023_08_R.csv
+2023_08_R,2023,8,8,virtual_safety_car,virtual safety car deployed,race_events_2023_08_R.csv
+2023_09_R,2023,71,71,red_flag,chequered flag,race_events_2023_09_R.csv
+2023_09_R,2023,1,1,safety_car,,race_events_2023_09_R.csv
+2023_09_R,2023,1,2,safety_car,,race_events_2023_09_R.csv
+2023_09_R,2023,1,3,safety_car,safety car deployed,race_events_2023_09_R.csv
+2023_09_R,2023,2,2,safety_car,,race_events_2023_09_R.csv
+2023_09_R,2023,2,3,safety_car,,race_events_2023_09_R.csv
+2023_09_R,2023,3,3,safety_car,,race_events_2023_09_R.csv
+2023_09_R,2023,14,14,virtual_safety_car,,race_events_2023_09_R.csv
+2023_09_R,2023,14,15,virtual_safety_car,,race_events_2023_09_R.csv
+2023_09_R,2023,14,16,virtual_safety_car,virtual safety car deployed,race_events_2023_09_R.csv
+2023_09_R,2023,15,15,virtual_safety_car,,race_events_2023_09_R.csv
+2023_09_R,2023,15,16,virtual_safety_car,,race_events_2023_09_R.csv
+2023_09_R,2023,16,16,virtual_safety_car,,race_events_2023_09_R.csv
+2023_10_R,2023,52,52,red_flag,chequered flag,race_events_2023_10_R.csv
+2023_10_R,2023,33,33,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,33,34,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,33,38,safety_car,safety car deployed,race_events_2023_10_R.csv
+2023_10_R,2023,34,34,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,34,35,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,35,35,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,35,36,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,36,36,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,36,37,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,37,37,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,37,38,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,38,38,safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,32,32,virtual_safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,32,33,virtual_safety_car,,race_events_2023_10_R.csv
+2023_10_R,2023,33,33,virtual_safety_car,virtual safety car deployed,race_events_2023_10_R.csv
+2023_11_R,2023,70,70,red_flag,chequered flag,race_events_2023_11_R.csv
+2023_12_R,2023,44,44,red_flag,chequered flag,race_events_2023_12_R.csv
+2023_13_R,2023,64,72,red_flag,red flag,race_events_2023_13_R.csv
+2023_13_R,2023,15,15,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,16,16,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,16,17,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,16,66,safety_car,safety car deployed,race_events_2023_13_R.csv
+2023_13_R,2023,17,17,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,17,18,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,18,18,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,18,19,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,19,19,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,19,20,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,20,20,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,20,21,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,21,21,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,64,64,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,65,65,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,65,66,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,66,66,safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,15,15,virtual_safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,63,63,virtual_safety_car,,race_events_2023_13_R.csv
+2023_13_R,2023,64,64,virtual_safety_car,virtual safety car deployed,race_events_2023_13_R.csv
+2023_15_R,2023,62,62,red_flag,chequered flag,race_events_2023_15_R.csv
+2023_15_R,2023,19,19,safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,20,20,safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,20,21,safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,20,22,safety_car,safety car deployed,race_events_2023_15_R.csv
+2023_15_R,2023,21,21,safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,21,22,safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,22,22,safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,43,43,virtual_safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,43,44,virtual_safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,44,44,virtual_safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,44,45,virtual_safety_car,virtual safety car deployed,race_events_2023_15_R.csv
+2023_15_R,2023,45,45,virtual_safety_car,,race_events_2023_15_R.csv
+2023_15_R,2023,50,50,virtual_safety_car,pit exit incident involving cars 11 (per) and 23 (alb) noted - vsc infringement,race_events_2023_15_R.csv
+2023_15_R,2023,51,51,virtual_safety_car,fia stewards: pit exit incident involving cars 11 (per) and 23 (alb) will be investigated after the race - vsc infringement,race_events_2023_15_R.csv
+2023_16_R,2023,53,53,red_flag,chequered flag,race_events_2023_16_R.csv
+2023_16_R,2023,1,1,safety_car,,race_events_2023_16_R.csv
+2023_16_R,2023,1,2,safety_car,,race_events_2023_16_R.csv
+2023_16_R,2023,1,9,safety_car,safety car deployed,race_events_2023_16_R.csv
+2023_16_R,2023,2,2,safety_car,,race_events_2023_16_R.csv
+2023_16_R,2023,2,3,safety_car,,race_events_2023_16_R.csv
+2023_16_R,2023,3,3,safety_car,,race_events_2023_16_R.csv
+2023_16_R,2023,3,4,safety_car,,race_events_2023_16_R.csv
+2023_16_R,2023,4,4,safety_car,,race_events_2023_16_R.csv
+2023_16_R,2023,13,13,virtual_safety_car,,race_events_2023_16_R.csv
+2023_16_R,2023,14,14,virtual_safety_car,virtual safety car deployed,race_events_2023_16_R.csv
+2023_17_R,2023,57,57,red_flag,chequered flag,race_events_2023_17_R.csv
+2023_17_R,2023,1,1,safety_car,,race_events_2023_17_R.csv
+2023_17_R,2023,1,2,safety_car,,race_events_2023_17_R.csv
+2023_17_R,2023,1,4,safety_car,safety car deployed,race_events_2023_17_R.csv
+2023_17_R,2023,2,2,safety_car,,race_events_2023_17_R.csv
+2023_17_R,2023,2,3,safety_car,,race_events_2023_17_R.csv
+2023_17_R,2023,3,3,safety_car,,race_events_2023_17_R.csv
+2023_17_R,2023,3,4,safety_car,,race_events_2023_17_R.csv
+2023_17_R,2023,4,4,safety_car,,race_events_2023_17_R.csv
+2023_18_R,2023,56,56,red_flag,chequered flag,race_events_2023_18_R.csv
+2023_19_R,2023,34,71,red_flag,red flag,race_events_2023_19_R.csv
+2023_19_R,2023,32,32,safety_car,,race_events_2023_19_R.csv
+2023_19_R,2023,32,33,safety_car,,race_events_2023_19_R.csv
+2023_19_R,2023,33,33,safety_car,,race_events_2023_19_R.csv
+2023_19_R,2023,33,34,safety_car,,race_events_2023_19_R.csv
+2023_19_R,2023,33,35,safety_car,safety car deployed,race_events_2023_19_R.csv
+2023_19_R,2023,34,34,safety_car,,race_events_2023_19_R.csv
+2023_19_R,2023,34,35,safety_car,,race_events_2023_19_R.csv
+2023_19_R,2023,35,35,safety_car,,race_events_2023_19_R.csv
+2023_19_R,2023,4,4,virtual_safety_car,,race_events_2023_19_R.csv
+2023_19_R,2023,5,5,virtual_safety_car,virtual safety car deployed,race_events_2023_19_R.csv
+2023_20_R,2023,2,71,red_flag,red flag,race_events_2023_20_R.csv
+2023_20_R,2023,1,1,safety_car,,race_events_2023_20_R.csv
+2023_20_R,2023,1,2,safety_car,,race_events_2023_20_R.csv
+2023_20_R,2023,1,3,safety_car,safety car deployed,race_events_2023_20_R.csv
+2023_20_R,2023,2,2,safety_car,,race_events_2023_20_R.csv
+2023_21_R,2023,50,50,red_flag,chequered flag,race_events_2023_21_R.csv
+2023_21_R,2023,3,3,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,3,4,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,3,28,safety_car,safety car deployed,race_events_2023_21_R.csv
+2023_21_R,2023,4,4,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,4,5,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,5,5,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,5,6,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,6,6,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,26,26,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,26,27,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,27,27,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,27,28,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,28,28,safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,1,1,virtual_safety_car,,race_events_2023_21_R.csv
+2023_21_R,2023,1,2,virtual_safety_car,virtual safety car deployed,race_events_2023_21_R.csv
+2023_21_R,2023,2,2,virtual_safety_car,,race_events_2023_21_R.csv
+2023_22_R,2023,58,58,red_flag,chequered flag,race_events_2023_22_R.csv
+2024_01_R,2024,57,57,red_flag,chequered flag,race_events_2024_01_R.csv
+2024_02_R,2024,50,50,red_flag,chequered flag,race_events_2024_02_R.csv
+2024_02_R,2024,7,7,safety_car,,race_events_2024_02_R.csv
+2024_02_R,2024,7,8,safety_car,,race_events_2024_02_R.csv
+2024_02_R,2024,7,9,safety_car,safety car deployed,race_events_2024_02_R.csv
+2024_02_R,2024,8,8,safety_car,,race_events_2024_02_R.csv
+2024_02_R,2024,8,9,safety_car,,race_events_2024_02_R.csv
+2024_02_R,2024,9,9,safety_car,,race_events_2024_02_R.csv
+2024_03_R,2024,58,58,red_flag,chequered flag,race_events_2024_03_R.csv
+2024_03_R,2024,16,16,virtual_safety_car,,race_events_2024_03_R.csv
+2024_03_R,2024,17,17,virtual_safety_car,,race_events_2024_03_R.csv
+2024_03_R,2024,17,18,virtual_safety_car,virtual safety car deployed,race_events_2024_03_R.csv
+2024_03_R,2024,18,18,virtual_safety_car,,race_events_2024_03_R.csv
+2024_03_R,2024,56,56,virtual_safety_car,,race_events_2024_03_R.csv
+2024_03_R,2024,57,57,virtual_safety_car,,race_events_2024_03_R.csv
+2024_03_R,2024,57,58,virtual_safety_car,,race_events_2024_03_R.csv
+2024_03_R,2024,58,58,virtual_safety_car,virtual safety car deployed,race_events_2024_03_R.csv
+2024_04_R,2024,1,53,red_flag,red flag,race_events_2024_04_R.csv
+2024_04_R,2024,2,2,safety_car,all cars may overtake the safety car,race_events_2024_04_R.csv
+2024_05_R,2024,56,56,red_flag,chequered flag,race_events_2024_05_R.csv
+2024_05_R,2024,23,23,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,23,24,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,23,42,safety_car,safety car deployed,race_events_2024_05_R.csv
+2024_05_R,2024,24,24,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,24,25,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,25,25,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,25,26,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,26,26,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,26,27,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,27,27,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,27,28,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,28,28,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,28,29,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,29,29,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,29,30,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,30,30,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,30,31,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,31,31,safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,21,21,virtual_safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,21,22,virtual_safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,22,22,virtual_safety_car,virtual safety car deployed,race_events_2024_05_R.csv
+2024_05_R,2024,22,23,virtual_safety_car,,race_events_2024_05_R.csv
+2024_05_R,2024,23,23,virtual_safety_car,,race_events_2024_05_R.csv
+2024_06_R,2024,57,57,red_flag,chequered flag,race_events_2024_06_R.csv
+2024_06_R,2024,28,28,safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,28,29,safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,28,45,safety_car,safety car deployed,race_events_2024_06_R.csv
+2024_06_R,2024,29,29,safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,29,30,safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,30,30,safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,30,31,safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,31,31,safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,31,32,safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,32,32,safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,22,22,virtual_safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,22,23,virtual_safety_car,,race_events_2024_06_R.csv
+2024_06_R,2024,23,23,virtual_safety_car,virtual safety car deployed,race_events_2024_06_R.csv
+2024_07_R,2024,63,63,red_flag,chequered flag,race_events_2024_07_R.csv
+2024_08_R,2024,1,78,red_flag,red flag,race_events_2024_08_R.csv
+2024_08_R,2024,1,1,safety_car,all cars may overtake the safety car,race_events_2024_08_R.csv
+2024_08_R,2024,1,2,safety_car,,race_events_2024_08_R.csv
+2024_08_R,2024,2,2,safety_car,,race_events_2024_08_R.csv
+2024_09_R,2024,70,70,red_flag,chequered flag,race_events_2024_09_R.csv
+2024_09_R,2024,24,24,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,25,25,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,25,26,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,25,58,safety_car,safety car deployed,race_events_2024_09_R.csv
+2024_09_R,2024,26,26,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,26,27,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,27,27,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,27,28,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,28,28,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,28,29,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,29,29,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,52,52,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,53,53,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,53,54,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,54,54,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,54,55,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,55,55,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,55,56,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,56,56,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,56,57,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,57,57,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,57,58,safety_car,,race_events_2024_09_R.csv
+2024_09_R,2024,58,58,safety_car,,race_events_2024_09_R.csv
+2024_10_R,2024,66,66,red_flag,chequered flag,race_events_2024_10_R.csv
+2024_11_R,2024,71,71,red_flag,chequered flag,race_events_2024_11_R.csv
+2024_11_R,2024,64,64,virtual_safety_car,,race_events_2024_11_R.csv
+2024_11_R,2024,64,65,virtual_safety_car,,race_events_2024_11_R.csv
+2024_11_R,2024,65,65,virtual_safety_car,,race_events_2024_11_R.csv
+2024_11_R,2024,66,66,virtual_safety_car,virtual safety car deployed,race_events_2024_11_R.csv
+2024_12_R,2024,52,52,red_flag,chequered flag,race_events_2024_12_R.csv
+2024_13_R,2024,70,70,red_flag,chequered flag,race_events_2024_13_R.csv
+2024_14_R,2024,44,44,red_flag,chequered flag,race_events_2024_14_R.csv
+2024_15_R,2024,72,72,red_flag,chequered flag,race_events_2024_15_R.csv
+2024_16_R,2024,53,53,red_flag,chequered flag,race_events_2024_16_R.csv
+2024_17_R,2024,51,51,red_flag,chequered flag,race_events_2024_17_R.csv
+2024_17_R,2024,49,49,virtual_safety_car,,race_events_2024_17_R.csv
+2024_17_R,2024,50,50,virtual_safety_car,,race_events_2024_17_R.csv
+2024_17_R,2024,51,51,virtual_safety_car,virtual safety car deployed,race_events_2024_17_R.csv
+2024_18_R,2024,62,62,red_flag,chequered flag,race_events_2024_18_R.csv
+2024_19_R,2024,56,56,red_flag,chequered flag,race_events_2024_19_R.csv
+2024_19_R,2024,3,3,safety_car,,race_events_2024_19_R.csv
+2024_19_R,2024,3,4,safety_car,,race_events_2024_19_R.csv
+2024_19_R,2024,3,5,safety_car,safety car deployed,race_events_2024_19_R.csv
+2024_19_R,2024,4,4,safety_car,,race_events_2024_19_R.csv
+2024_19_R,2024,4,5,safety_car,,race_events_2024_19_R.csv
+2024_19_R,2024,5,5,safety_car,,race_events_2024_19_R.csv
+2024_20_R,2024,71,71,red_flag,chequered flag,race_events_2024_20_R.csv
+2024_20_R,2024,1,1,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,1,2,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,1,6,safety_car,safety car deployed,race_events_2024_20_R.csv
+2024_20_R,2024,2,2,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,2,3,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,3,3,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,3,4,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,4,4,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,4,5,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,5,5,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,5,6,safety_car,,race_events_2024_20_R.csv
+2024_20_R,2024,6,6,safety_car,,race_events_2024_20_R.csv
+2024_21_R,2024,32,69,red_flag,red flag,race_events_2024_21_R.csv
+2024_21_R,2024,28,28,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,29,29,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,29,30,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,30,30,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,30,31,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,30,42,safety_car,safety car deployed,race_events_2024_21_R.csv
+2024_21_R,2024,31,31,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,32,32,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,39,39,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,39,40,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,40,40,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,40,41,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,41,41,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,41,42,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,42,42,safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,27,27,virtual_safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,27,28,virtual_safety_car,,race_events_2024_21_R.csv
+2024_21_R,2024,28,28,virtual_safety_car,virtual safety car deployed,race_events_2024_21_R.csv
+2024_21_R,2024,29,29,virtual_safety_car,,race_events_2024_21_R.csv
+2024_22_R,2024,50,50,red_flag,chequered flag,race_events_2024_22_R.csv
+2024_23_R,2024,57,57,red_flag,chequered flag,race_events_2024_23_R.csv
+2024_23_R,2024,1,1,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,1,2,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,1,57,safety_car,safety car deployed,race_events_2024_23_R.csv
+2024_23_R,2024,2,2,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,2,3,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,3,3,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,3,4,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,4,4,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,34,34,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,34,35,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,35,35,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,35,36,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,36,36,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,36,37,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,37,37,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,37,38,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,38,38,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,38,39,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,39,39,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,39,40,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,40,40,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,40,41,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,41,41,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,41,42,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,42,42,safety_car,,race_events_2024_23_R.csv
+2024_23_R,2024,40,40,virtual_safety_car,virtual safety car deployed,race_events_2024_23_R.csv
+2024_24_R,2024,58,58,red_flag,chequered flag,race_events_2024_24_R.csv
+2024_24_R,2024,2,2,virtual_safety_car,,race_events_2024_24_R.csv
+2024_24_R,2024,2,3,virtual_safety_car,virtual safety car deployed,race_events_2024_24_R.csv
+2024_24_R,2024,3,3,virtual_safety_car,,race_events_2024_24_R.csv
+2025_01_R,2025,57,57,red_flag,chequered flag,race_events_2025_01_R.csv
+2025_01_R,2025,1,1,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,1,2,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,1,51,safety_car,safety car deployed,race_events_2025_01_R.csv
+2025_01_R,2025,2,2,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,2,3,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,3,3,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,3,4,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,4,4,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,4,5,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,5,5,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,5,6,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,6,6,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,6,7,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,7,7,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,33,33,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,33,34,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,34,34,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,34,35,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,35,35,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,35,36,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,36,36,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,36,37,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,37,37,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,37,38,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,38,38,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,38,39,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,39,39,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,39,40,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,40,40,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,40,41,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,41,41,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,46,46,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,47,47,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,47,48,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,48,48,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,48,49,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,49,49,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,49,50,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,50,50,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,50,51,safety_car,,race_events_2025_01_R.csv
+2025_01_R,2025,51,51,safety_car,,race_events_2025_01_R.csv
+2025_02_R,2025,56,56,red_flag,chequered flag,race_events_2025_02_R.csv
+2025_03_R,2025,53,53,red_flag,chequered flag,race_events_2025_03_R.csv
+2025_04_R,2025,57,57,red_flag,chequered flag,race_events_2025_04_R.csv
+2025_04_R,2025,32,32,safety_car,,race_events_2025_04_R.csv
+2025_04_R,2025,32,33,safety_car,,race_events_2025_04_R.csv
+2025_04_R,2025,32,42,safety_car,safety car deployed,race_events_2025_04_R.csv
+2025_04_R,2025,33,33,safety_car,,race_events_2025_04_R.csv
+2025_04_R,2025,33,34,safety_car,,race_events_2025_04_R.csv
+2025_04_R,2025,34,34,safety_car,,race_events_2025_04_R.csv
+2025_04_R,2025,34,35,safety_car,,race_events_2025_04_R.csv
+2025_04_R,2025,35,35,safety_car,,race_events_2025_04_R.csv
+2025_05_R,2025,50,50,red_flag,chequered flag,race_events_2025_05_R.csv
+2025_05_R,2025,1,1,safety_car,,race_events_2025_05_R.csv
+2025_05_R,2025,1,2,safety_car,,race_events_2025_05_R.csv
+2025_05_R,2025,1,3,safety_car,safety car deployed,race_events_2025_05_R.csv
+2025_05_R,2025,2,2,safety_car,,race_events_2025_05_R.csv
+2025_05_R,2025,2,3,safety_car,,race_events_2025_05_R.csv
+2025_05_R,2025,3,3,safety_car,,race_events_2025_05_R.csv
+2025_06_R,2025,57,57,red_flag,chequered flag,race_events_2025_06_R.csv
+2025_06_R,2025,2,2,virtual_safety_car,,race_events_2025_06_R.csv
+2025_06_R,2025,2,3,virtual_safety_car,virtual safety car deployed,race_events_2025_06_R.csv
+2025_06_R,2025,3,3,virtual_safety_car,,race_events_2025_06_R.csv
+2025_06_R,2025,28,28,virtual_safety_car,,race_events_2025_06_R.csv
+2025_06_R,2025,28,29,virtual_safety_car,,race_events_2025_06_R.csv
+2025_06_R,2025,29,29,virtual_safety_car,,race_events_2025_06_R.csv
+2025_06_R,2025,29,30,virtual_safety_car,virtual safety car deployed,race_events_2025_06_R.csv
+2025_06_R,2025,30,30,virtual_safety_car,,race_events_2025_06_R.csv
+2025_06_R,2025,32,32,virtual_safety_car,,race_events_2025_06_R.csv
+2025_06_R,2025,33,33,virtual_safety_car,,race_events_2025_06_R.csv
+2025_06_R,2025,33,34,virtual_safety_car,virtual safety car deployed,race_events_2025_06_R.csv
+2025_06_R,2025,34,34,virtual_safety_car,,race_events_2025_06_R.csv
+2025_07_R,2025,63,63,red_flag,chequered flag,race_events_2025_07_R.csv
+2025_07_R,2025,45,45,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,45,46,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,46,46,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,46,47,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,46,55,safety_car,safety car deployed,race_events_2025_07_R.csv
+2025_07_R,2025,47,47,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,47,48,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,48,48,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,48,49,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,49,49,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,49,50,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,50,50,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,50,51,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,51,51,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,51,52,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,52,52,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,52,53,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,53,53,safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,28,28,virtual_safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,29,29,virtual_safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,29,30,virtual_safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,29,31,virtual_safety_car,virtual safety car deployed,race_events_2025_07_R.csv
+2025_07_R,2025,30,30,virtual_safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,30,31,virtual_safety_car,,race_events_2025_07_R.csv
+2025_07_R,2025,31,31,virtual_safety_car,,race_events_2025_07_R.csv
+2025_08_R,2025,78,78,red_flag,chequered flag,race_events_2025_08_R.csv
+2025_08_R,2025,1,1,virtual_safety_car,,race_events_2025_08_R.csv
+2025_08_R,2025,2,2,virtual_safety_car,,race_events_2025_08_R.csv
+2025_08_R,2025,2,3,virtual_safety_car,,race_events_2025_08_R.csv
+2025_08_R,2025,2,4,virtual_safety_car,virtual safety car deployed,race_events_2025_08_R.csv
+2025_08_R,2025,3,3,virtual_safety_car,,race_events_2025_08_R.csv
+2025_08_R,2025,3,4,virtual_safety_car,,race_events_2025_08_R.csv
+2025_08_R,2025,4,4,virtual_safety_car,,race_events_2025_08_R.csv
+2025_09_R,2025,66,66,red_flag,chequered flag,race_events_2025_09_R.csv
+2025_09_R,2025,54,54,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,54,55,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,55,55,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,55,56,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,55,60,safety_car,safety car deployed,race_events_2025_09_R.csv
+2025_09_R,2025,56,56,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,56,57,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,57,57,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,57,58,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,58,58,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,58,59,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,59,59,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,59,60,safety_car,,race_events_2025_09_R.csv
+2025_09_R,2025,60,60,safety_car,,race_events_2025_09_R.csv
+2025_10_R,2025,70,70,red_flag,chequered flag,race_events_2025_10_R.csv
+2025_10_R,2025,66,66,safety_car,,race_events_2025_10_R.csv
+2025_10_R,2025,66,67,safety_car,,race_events_2025_10_R.csv
+2025_10_R,2025,67,67,safety_car,,race_events_2025_10_R.csv
+2025_10_R,2025,67,68,safety_car,,race_events_2025_10_R.csv
+2025_10_R,2025,67,70,safety_car,safety car deployed,race_events_2025_10_R.csv
+2025_10_R,2025,68,68,safety_car,,race_events_2025_10_R.csv
+2025_10_R,2025,68,69,safety_car,,race_events_2025_10_R.csv
+2025_10_R,2025,69,69,safety_car,,race_events_2025_10_R.csv
+2025_10_R,2025,69,70,safety_car,,race_events_2025_10_R.csv
+2025_10_R,2025,70,70,safety_car,,race_events_2025_10_R.csv
+2025_11_R,2025,70,70,red_flag,chequered flag,race_events_2025_11_R.csv
+2025_11_R,2025,1,1,safety_car,,race_events_2025_11_R.csv
+2025_11_R,2025,1,2,safety_car,,race_events_2025_11_R.csv
+2025_11_R,2025,1,3,safety_car,safety car deployed,race_events_2025_11_R.csv
+2025_11_R,2025,2,2,safety_car,,race_events_2025_11_R.csv
+2025_11_R,2025,2,3,safety_car,,race_events_2025_11_R.csv
+2025_11_R,2025,3,3,safety_car,,race_events_2025_11_R.csv
+2025_12_R,2025,52,52,red_flag,chequered flag,race_events_2025_12_R.csv
+2025_12_R,2025,1,48,safety_car,formation lap will be started behind the safety car,race_events_2025_12_R.csv
+2025_12_R,2025,13,13,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,13,14,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,14,14,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,14,15,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,15,15,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,15,16,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,16,16,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,16,17,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,17,17,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,17,18,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,18,18,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,18,19,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,19,19,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,19,20,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,20,20,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,20,21,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,21,21,safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,1,1,virtual_safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,2,2,virtual_safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,2,3,virtual_safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,2,4,virtual_safety_car,virtual safety car deployed,race_events_2025_12_R.csv
+2025_12_R,2025,3,3,virtual_safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,4,4,virtual_safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,5,5,virtual_safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,5,6,virtual_safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,5,7,virtual_safety_car,virtual safety car deployed,race_events_2025_12_R.csv
+2025_12_R,2025,6,6,virtual_safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,6,7,virtual_safety_car,,race_events_2025_12_R.csv
+2025_12_R,2025,7,7,virtual_safety_car,,race_events_2025_12_R.csv
+2025_13_R,2025,1,44,red_flag,red flag,race_events_2025_13_R.csv
+2025_13_R,2025,1,1,safety_car,formation lap will be started behind the safety car,race_events_2025_13_R.csv
+2025_13_R,2025,1,2,safety_car,,race_events_2025_13_R.csv
+2025_13_R,2025,2,2,safety_car,,race_events_2025_13_R.csv
+2025_13_R,2025,2,3,safety_car,,race_events_2025_13_R.csv
+2025_13_R,2025,3,3,safety_car,,race_events_2025_13_R.csv
+2025_13_R,2025,3,4,safety_car,,race_events_2025_13_R.csv
+2025_13_R,2025,4,4,safety_car,,race_events_2025_13_R.csv
+2025_14_R,2025,70,70,red_flag,chequered flag,race_events_2025_14_R.csv
+2025_15_R,2025,72,72,red_flag,chequered flag,race_events_2025_15_R.csv
+2025_15_R,2025,22,22,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,23,23,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,23,24,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,23,68,safety_car,safety car deployed,race_events_2025_15_R.csv
+2025_15_R,2025,24,24,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,24,25,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,25,25,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,25,26,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,26,26,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,52,52,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,53,53,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,53,54,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,54,54,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,54,55,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,55,55,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,55,56,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,56,56,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,56,57,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,57,57,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,65,65,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,65,66,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,66,66,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,66,67,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,67,67,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,67,68,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,68,68,safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,30,30,virtual_safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,31,31,virtual_safety_car,,race_events_2025_15_R.csv
+2025_15_R,2025,31,32,virtual_safety_car,virtual safety car deployed,race_events_2025_15_R.csv
+2025_15_R,2025,32,32,virtual_safety_car,,race_events_2025_15_R.csv
+2025_16_R,2025,53,53,red_flag,chequered flag,race_events_2025_16_R.csv
+2025_17_R,2025,51,51,red_flag,chequered flag,race_events_2025_17_R.csv
+2025_17_R,2025,1,1,safety_car,,race_events_2025_17_R.csv
+2025_17_R,2025,1,2,safety_car,,race_events_2025_17_R.csv
+2025_17_R,2025,1,4,safety_car,safety car deployed,race_events_2025_17_R.csv
+2025_17_R,2025,2,2,safety_car,,race_events_2025_17_R.csv
+2025_17_R,2025,2,3,safety_car,,race_events_2025_17_R.csv
+2025_17_R,2025,3,3,safety_car,,race_events_2025_17_R.csv
+2025_17_R,2025,3,4,safety_car,,race_events_2025_17_R.csv
+2025_17_R,2025,4,4,safety_car,,race_events_2025_17_R.csv
+2025_18_R,2025,62,62,red_flag,chequered flag,race_events_2025_18_R.csv
+2025_19_R,2025,56,56,red_flag,chequered flag,race_events_2025_19_R.csv
+2025_19_R,2025,7,7,virtual_safety_car,,race_events_2025_19_R.csv
+2025_19_R,2025,7,8,virtual_safety_car,virtual safety car deployed,race_events_2025_19_R.csv
+2025_19_R,2025,8,8,virtual_safety_car,,race_events_2025_19_R.csv
+2025_19_R,2025,9,9,virtual_safety_car,,race_events_2025_19_R.csv
+2025_20_R,2025,71,71,red_flag,chequered flag,race_events_2025_20_R.csv
+2025_20_R,2025,69,69,virtual_safety_car,,race_events_2025_20_R.csv
+2025_20_R,2025,70,70,virtual_safety_car,,race_events_2025_20_R.csv
+2025_20_R,2025,70,71,virtual_safety_car,virtual safety car deployed,race_events_2025_20_R.csv
+2025_20_R,2025,71,71,virtual_safety_car,,race_events_2025_20_R.csv
+2025_21_R,2025,71,71,red_flag,chequered flag,race_events_2025_21_R.csv
+2025_21_R,2025,2,2,safety_car,,race_events_2025_21_R.csv
+2025_21_R,2025,2,3,safety_car,,race_events_2025_21_R.csv
+2025_21_R,2025,2,5,safety_car,safety car deployed,race_events_2025_21_R.csv
+2025_21_R,2025,3,3,safety_car,,race_events_2025_21_R.csv
+2025_21_R,2025,3,4,safety_car,,race_events_2025_21_R.csv
+2025_21_R,2025,4,4,safety_car,,race_events_2025_21_R.csv
+2025_21_R,2025,4,5,safety_car,,race_events_2025_21_R.csv
+2025_21_R,2025,5,5,safety_car,,race_events_2025_21_R.csv
+2025_21_R,2025,6,6,virtual_safety_car,,race_events_2025_21_R.csv
+2025_21_R,2025,7,7,virtual_safety_car,,race_events_2025_21_R.csv
+2025_21_R,2025,7,8,virtual_safety_car,virtual safety car deployed,race_events_2025_21_R.csv
+2025_21_R,2025,8,8,virtual_safety_car,,race_events_2025_21_R.csv
+2025_22_R,2025,50,50,red_flag,chequered flag,race_events_2025_22_R.csv
+2025_22_R,2025,2,2,virtual_safety_car,,race_events_2025_22_R.csv
+2025_22_R,2025,2,3,virtual_safety_car,,race_events_2025_22_R.csv
+2025_22_R,2025,2,4,virtual_safety_car,virtual safety car deployed,race_events_2025_22_R.csv
+2025_22_R,2025,3,3,virtual_safety_car,,race_events_2025_22_R.csv
+2025_22_R,2025,4,4,virtual_safety_car,,race_events_2025_22_R.csv
+2025_22_R,2025,15,15,virtual_safety_car,,race_events_2025_22_R.csv
+2025_22_R,2025,16,16,virtual_safety_car,virtual safety car deployed,race_events_2025_22_R.csv
+2025_23_R,2025,57,57,red_flag,chequered flag,race_events_2025_23_R.csv
+2025_23_R,2025,7,7,safety_car,,race_events_2025_23_R.csv
+2025_23_R,2025,7,8,safety_car,,race_events_2025_23_R.csv
+2025_23_R,2025,7,10,safety_car,safety car deployed,race_events_2025_23_R.csv
+2025_23_R,2025,8,8,safety_car,,race_events_2025_23_R.csv
+2025_23_R,2025,8,9,safety_car,,race_events_2025_23_R.csv
+2025_23_R,2025,9,9,safety_car,,race_events_2025_23_R.csv
+2025_23_R,2025,9,10,safety_car,,race_events_2025_23_R.csv
+2025_23_R,2025,10,10,safety_car,,race_events_2025_23_R.csv
+2025_24_R,2025,58,58,red_flag,chequered flag,race_events_2025_24_R.csv

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2020_10_R,2020,10,sochi,Sochi,Russia,2020-09-27,53,0 days 00:00:56.212500,1.0,5.812852567788895,0.8225602027883396

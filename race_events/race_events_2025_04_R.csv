@@ -1,0 +1,10 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2025_04_R,2025,57,57,red_flag,chequered flag
+2025_04_R,2025,32,32,safety_car,
+2025_04_R,2025,32,33,safety_car,
+2025_04_R,2025,32,42,safety_car,safety car deployed
+2025_04_R,2025,33,33,safety_car,
+2025_04_R,2025,33,34,safety_car,
+2025_04_R,2025,34,34,safety_car,
+2025_04_R,2025,34,35,safety_car,
+2025_04_R,2025,35,35,safety_car,

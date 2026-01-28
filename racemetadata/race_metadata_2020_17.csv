@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2020_17_R,2020,17,yas_island,Yas Island,Abu Dhabi,2020-12-13,55,0 days 00:00:50.333000,1.0,5.509137132860685,0.8943894389438944

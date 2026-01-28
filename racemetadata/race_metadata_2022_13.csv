@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_13_R,2022,13,budapest,Budapest,Hungary,2022-07-31,70,0 days 00:00:45.859500,0.0,4.323454005033654,0.7865546218487395

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_17_R,2023,17,lusail,Lusail,Qatar,2023-10-08,57,0 days 00:00:58.531500,1.0,5.371705667927312,0.6810673443456163

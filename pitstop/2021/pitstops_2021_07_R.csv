@@ -1,0 +1,23 @@
+race_id,season,lap_number,driver_id,team_id,pit_stop_number,pit_entry_time,pit_exit_time,pit_lane_time,stationary_time,tyre_compound_before,tyre_compound_after,tyre_age_before
+2021_07_R,2021,18,alonso,alpine,1,0 days 01:03:50.287000,0 days 01:04:21.483000,0 days 00:00:31.196000,,MEDIUM,HARD,21
+2021_07_R,2021,17,bottas,mercedes,1,0 days 01:01:35.047000,0 days 01:02:05.528000,0 days 00:00:30.481000,,MEDIUM,HARD,20
+2021_07_R,2021,17,gasly,alphatauri,1,0 days 01:02:02.358000,0 days 01:02:33.015000,0 days 00:00:30.657000,,MEDIUM,HARD,22
+2021_07_R,2021,28,giovinazzi,alfa,1,0 days 01:20:48.730000,0 days 01:21:19.151000,0 days 00:00:30.421000,,HARD,MEDIUM,28
+2021_07_R,2021,19,hamilton,mercedes,1,0 days 01:04:47.421000,0 days 01:05:17.562000,0 days 00:00:30.141000,,MEDIUM,HARD,22
+2021_07_R,2021,18,latifi,williams,1,0 days 01:04:02.090000,0 days 01:04:31.990000,0 days 00:00:29.900000,,MEDIUM,HARD,18
+2021_07_R,2021,14,leclerc,ferrari,1,0 days 00:57:00.271000,0 days 00:57:31.040000,0 days 00:00:30.769000,,MEDIUM,HARD,17
+2021_07_R,2021,38,leclerc,ferrari,2,0 days 01:37:29.388000,0 days 01:38:01.090000,0 days 00:00:31.702000,,HARD,MEDIUM,24
+2021_07_R,2021,31,mazepin,haas,1,0 days 01:26:18.026000,0 days 01:26:49.004000,0 days 00:00:30.978000,,HARD,MEDIUM,31
+2021_07_R,2021,15,mick_schumacher,haas,1,0 days 00:59:11.648000,0 days 00:59:41.574000,0 days 00:00:29.926000,,MEDIUM,HARD,15
+2021_07_R,2021,24,norris,mclaren,1,0 days 01:13:44.961000,0 days 01:14:15.580000,0 days 00:00:30.619000,,MEDIUM,HARD,29
+2021_07_R,2021,28,ocon,alpine,1,0 days 01:20:47.614000,0 days 01:21:17.693000,0 days 00:00:30.079000,,HARD,MEDIUM,28
+2021_07_R,2021,24,perez,red_bull,1,0 days 01:13:15.208000,0 days 01:13:44.939000,0 days 00:00:29.731000,,MEDIUM,HARD,27
+2021_07_R,2021,33,raikkonen,alfa,1,0 days 01:29:19.150000,0 days 01:29:50.357000,0 days 00:00:31.207000,,HARD,MEDIUM,33
+2021_07_R,2021,16,ricciardo,mclaren,1,0 days 01:00:21.704000,0 days 01:00:51.653000,0 days 00:00:29.949000,,MEDIUM,HARD,21
+2021_07_R,2021,17,russell,williams,1,0 days 01:02:17.921000,0 days 01:02:48.362000,0 days 00:00:30.441000,,MEDIUM,HARD,17
+2021_07_R,2021,17,sainz,ferrari,1,0 days 01:02:00.621000,0 days 01:02:31.080000,0 days 00:00:30.459000,,MEDIUM,HARD,20
+2021_07_R,2021,34,stroll,aston_martin,1,0 days 01:30:38.350000,0 days 01:31:09.374000,0 days 00:00:31.024000,,HARD,SOFT,34
+2021_07_R,2021,15,tsunoda,alphatauri,1,0 days 00:58:52.502000,0 days 00:59:22.562000,0 days 00:00:30.060000,,MEDIUM,HARD,15
+2021_07_R,2021,18,max_verstappen,red_bull,1,0 days 01:03:11.373000,0 days 01:03:41.059000,0 days 00:00:29.686000,,MEDIUM,HARD,21
+2021_07_R,2021,32,max_verstappen,red_bull,2,0 days 01:26:21.189000,0 days 01:26:51.350000,0 days 00:00:30.161000,,HARD,MEDIUM,14
+2021_07_R,2021,37,vettel,aston_martin,1,0 days 01:35:30.164000,0 days 01:36:01.475000,0 days 00:00:31.311000,,HARD,MEDIUM,37

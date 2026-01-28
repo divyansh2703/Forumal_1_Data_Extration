@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_07_R,2025,7,imola,Imola,Italy,2025-05-18,63,0 days 00:01:44.057000,0.5,4.881129899829233,0.7901364113326338

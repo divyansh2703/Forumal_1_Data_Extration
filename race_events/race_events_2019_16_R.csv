@@ -1,0 +1,21 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2019_16_R,2019,53,53,red_flag,chequered flag
+2019_16_R,2019,1,1,safety_car,
+2019_16_R,2019,1,2,safety_car,
+2019_16_R,2019,1,32,safety_car,safety car deployed
+2019_16_R,2019,2,2,safety_car,
+2019_16_R,2019,2,3,safety_car,
+2019_16_R,2019,3,3,safety_car,
+2019_16_R,2019,28,28,safety_car,
+2019_16_R,2019,29,29,safety_car,
+2019_16_R,2019,29,30,safety_car,
+2019_16_R,2019,30,30,safety_car,
+2019_16_R,2019,30,31,safety_car,
+2019_16_R,2019,31,31,safety_car,
+2019_16_R,2019,31,32,safety_car,
+2019_16_R,2019,32,32,safety_car,
+2019_16_R,2019,27,27,virtual_safety_car,
+2019_16_R,2019,27,28,virtual_safety_car,
+2019_16_R,2019,28,28,virtual_safety_car,
+2019_16_R,2019,28,29,virtual_safety_car,virtual safety car deployed
+2019_16_R,2019,29,29,virtual_safety_car,

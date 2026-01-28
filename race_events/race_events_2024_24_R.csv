@@ -1,0 +1,5 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2024_24_R,2024,58,58,red_flag,chequered flag
+2024_24_R,2024,2,2,virtual_safety_car,
+2024_24_R,2024,2,3,virtual_safety_car,virtual safety car deployed
+2024_24_R,2024,3,3,virtual_safety_car,

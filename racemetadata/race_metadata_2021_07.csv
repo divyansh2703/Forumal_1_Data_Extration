@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_07_R,2021,7,le_castellet,Le Castellet,France,2021-06-20,53,0 days 00:00:53.143500,0.0,5.757261219835108,0.8093306288032455

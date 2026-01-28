@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2020_04_R,2020,4,silverstone,Silverstone,Great Britain,2020-08-02,52,0 days 00:01:31.062500,1.0,5.834168261797435,0.8888888888888888

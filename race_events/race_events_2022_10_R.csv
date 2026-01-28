@@ -1,0 +1,13 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2022_10_R,2022,1,52,red_flag,red flag
+2022_10_R,2022,2,2,safety_car,safety car will enter pits: standing start
+2022_10_R,2022,38,38,safety_car,
+2022_10_R,2022,38,39,safety_car,
+2022_10_R,2022,39,39,safety_car,
+2022_10_R,2022,39,40,safety_car,
+2022_10_R,2022,39,42,safety_car,safety car deployed
+2022_10_R,2022,40,40,safety_car,
+2022_10_R,2022,40,41,safety_car,
+2022_10_R,2022,41,41,safety_car,
+2022_10_R,2022,41,42,safety_car,
+2022_10_R,2022,42,42,safety_car,

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_05_R,2024,5,shanghai,Shanghai,China,2024-04-21,56,0 days 00:00:49.241500,1.0,5.367189827071204,0.7661822985468957

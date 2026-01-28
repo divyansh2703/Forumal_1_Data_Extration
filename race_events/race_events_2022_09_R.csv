@@ -1,0 +1,23 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2022_09_R,2022,70,70,red_flag,chequered flag
+2022_09_R,2022,48,48,safety_car,
+2022_09_R,2022,49,49,safety_car,
+2022_09_R,2022,49,50,safety_car,
+2022_09_R,2022,49,64,safety_car,safety car deployed
+2022_09_R,2022,50,50,safety_car,
+2022_09_R,2022,50,51,safety_car,
+2022_09_R,2022,51,51,safety_car,
+2022_09_R,2022,51,52,safety_car,
+2022_09_R,2022,52,52,safety_car,
+2022_09_R,2022,52,53,safety_car,
+2022_09_R,2022,53,53,safety_car,
+2022_09_R,2022,53,54,safety_car,
+2022_09_R,2022,54,54,safety_car,
+2022_09_R,2022,8,8,virtual_safety_car,
+2022_09_R,2022,9,9,virtual_safety_car,
+2022_09_R,2022,9,10,virtual_safety_car,virtual safety car deployed
+2022_09_R,2022,10,10,virtual_safety_car,
+2022_09_R,2022,19,19,virtual_safety_car,
+2022_09_R,2022,19,20,virtual_safety_car,
+2022_09_R,2022,20,20,virtual_safety_car,virtual safety car deployed
+2022_09_R,2022,21,21,virtual_safety_car,

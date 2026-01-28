@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_06_R,2021,6,baku,Baku,Azerbaijan,2021-06-06,51,0 days 00:00:47.558500,1.0,5.946362278788614,0.8055172413793104

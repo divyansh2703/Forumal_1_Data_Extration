@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_03_R,2019,3,shanghai,Shanghai,China,2019-04-14,56,0 days 00:00:48,0.0,5.434253422376745,0.8360128617363344

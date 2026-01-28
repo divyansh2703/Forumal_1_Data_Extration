@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_04_R,2025,4,sakhir,Sakhir,Bahrain,2025-04-13,57,0 days 00:00:48.939500,1.0,5.376529101019889,0.7391774891774892

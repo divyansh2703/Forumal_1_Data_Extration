@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_17_R,2025,17,baku,Baku,Azerbaijan,2025-09-21,51,0 days 00:00:41.989000,0.5,5.931569614502093,0.8594847775175645

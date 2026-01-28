@@ -1,0 +1,9 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2023_02_R,2023,50,50,red_flag,chequered flag
+2023_02_R,2023,17,17,safety_car,
+2023_02_R,2023,18,18,safety_car,
+2023_02_R,2023,18,19,safety_car,
+2023_02_R,2023,18,20,safety_car,safety car deployed
+2023_02_R,2023,19,19,safety_car,
+2023_02_R,2023,19,20,safety_car,
+2023_02_R,2023,20,20,safety_car,

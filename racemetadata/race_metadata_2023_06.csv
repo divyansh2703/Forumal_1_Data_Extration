@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_06_R,2023,6,monaco,Monaco,Monaco,2023-05-28,78,0 days 00:01:20.599000,0.0,3.2749450089791217,0.9305654974946314

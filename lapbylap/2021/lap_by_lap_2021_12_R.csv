@@ -1,0 +1,1 @@
+race_id,season,lap_number,driver_id,team_id,position,lap_time,lap_time_delta_to_leader,gap_ahead,gap_behind,stint_number,tyre_compound,tyre_age,is_pit_lap,is_out_lap,is_in_lap,track_status,sector_1_time,sector_2_time,sector_3_time,speed_trap,is_under_safety_car,is_under_virtual_safety_car

@@ -1,0 +1,4 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2020_09_R,2020,8,8,red_flag,RED FLAG
+2020_09_R,2020,45,45,red_flag,RED FLAG
+2020_09_R,2020,59,59,red_flag,CHEQUERED FLAG

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2022_20_R,2022,20,mexico_city,Mexico City,Mexico,2022-10-30,71,0 days 00:00:46.507000,0.3333333333333333,4.2354813614242595,0.8876755070202809

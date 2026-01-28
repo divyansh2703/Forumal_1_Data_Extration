@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2019_12_R,2019,12,budapest,Budapest,Hungary,2019-08-04,70,0 days 00:00:43.076000,0.0,4.365578549440943,0.8844065166795966

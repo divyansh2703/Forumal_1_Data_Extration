@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_13_R,2025,13,spafrancorchamps,Spa-Francorchamps,Belgium,2025-07-27,44,0 days 00:01:07.888000,1.0,6.9415429218166835,0.8896457765667575

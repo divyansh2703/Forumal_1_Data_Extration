@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_05_R,2023,5,miami,Miami,United States,2023-05-07,57,0 days 00:00:42.981000,0.5,5.339904367927562,0.8225957049486461

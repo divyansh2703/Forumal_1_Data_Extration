@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_17_R,2021,17,austin,Austin,United States,2021-10-24,56,0 days 00:00:45.599000,0.0,5.4424296223025665,0.8164627363737487

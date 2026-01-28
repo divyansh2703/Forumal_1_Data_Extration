@@ -1,0 +1,12 @@
+race_id,season,lap_start,lap_end,event_type,cause
+2019_06_R,2019,78,78,red_flag,chequered flag
+2019_06_R,2019,10,10,safety_car,
+2019_06_R,2019,10,11,safety_car,
+2019_06_R,2019,11,11,safety_car,
+2019_06_R,2019,11,12,safety_car,
+2019_06_R,2019,11,14,safety_car,safety car deployed
+2019_06_R,2019,12,12,safety_car,
+2019_06_R,2019,12,13,safety_car,
+2019_06_R,2019,13,13,safety_car,
+2019_06_R,2019,13,14,safety_car,
+2019_06_R,2019,14,14,safety_car,

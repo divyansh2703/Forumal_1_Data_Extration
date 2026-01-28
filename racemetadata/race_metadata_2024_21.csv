@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_21_R,2024,21,so_paulo,São Paulo,Brazil,2024-11-03,69,0 days 00:01:48.971000,1.0,4.2515440828282465,0.8928571428571429

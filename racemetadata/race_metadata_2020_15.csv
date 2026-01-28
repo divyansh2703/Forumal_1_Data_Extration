@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2020_15_R,2020,15,sakhir,Sakhir,Bahrain,2020-11-29,54,0 days 00:00:51.338000,1.0,5.376891637395262,0.7605442176870748

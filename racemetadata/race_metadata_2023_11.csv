@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_11_R,2023,11,budapest,Budapest,Hungary,2023-07-23,70,0 days 00:00:43.653000,0.5,4.335120350813515,0.8563922942206655

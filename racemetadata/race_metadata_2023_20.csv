@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_20_R,2023,20,so_paulo,São Paulo,Brazil,2023-11-05,71,0 days 00:01:00.495000,1.0,4.251866140206838,0.8417849898580122

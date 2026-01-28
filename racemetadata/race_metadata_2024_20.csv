@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_20_R,2024,20,mexico_city,Mexico City,Mexico,2024-10-27,71,0 days 00:00:46.745000,0.3333333333333333,4.244571659177553,0.851569933396765

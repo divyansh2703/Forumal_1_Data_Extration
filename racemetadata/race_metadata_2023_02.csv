@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2023_02_R,2023,2,jeddah,Jeddah,Saudi Arabia,2023-03-19,50,0 days 00:00:55.145000,1.0,6.109214412440285,0.8697788697788698

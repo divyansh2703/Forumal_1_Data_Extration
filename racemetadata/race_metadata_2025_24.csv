@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_24_R,2025,24,yas_island,Yas Island,United Arab Emirates,2025-12-07,58,0 days 00:00:44.760000,0.0,5.214063596284981,0.774904214559387

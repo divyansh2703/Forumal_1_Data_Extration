@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_19_R,2024,19,austin,Austin,United States,2024-10-20,56,0 days 00:00:45.931000,0.5,5.457753421857526,0.8314855875831486

@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2021_02_R,2021,2,imola,Imola,Italy,2021-04-18,63,0 days 00:01:27.970500,1.0,4.903956635531544,0.8745762711864407

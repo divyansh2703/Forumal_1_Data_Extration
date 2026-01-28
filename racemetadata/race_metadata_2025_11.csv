@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2025_11_R,2025,11,spielberg,Spielberg,Austria,2025-06-29,70,0 days 00:00:43.127500,0.3333333333333333,4.29490464929177,0.8188188188188188

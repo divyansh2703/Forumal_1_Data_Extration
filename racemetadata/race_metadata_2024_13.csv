@@ -1,0 +1,2 @@
+race_id,season,round,circuit_id,circuit_name,country,race_date,total_laps,pit_lane_time_loss,safety_car_probability_baseline,track_length,overtaking_difficulty_index
+2024_13_R,2024,13,budapest,Budapest,Hungary,2024-07-21,70,0 days 00:00:42.447000,0.0,4.349589261957652,0.8190552441953562
